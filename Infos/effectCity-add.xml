@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>EFFECTCITY_NATION_ISRAEL_KINGDOM</zType>
+		<Name>TEXT_NATION_ISRAEL_KINGDOM</Name>
+		<bSingle>1</bSingle>
+		<iCityHP>5</iCityHP>
+		<iStrengthModifier>10</iStrengthModifier>
+		<aiYieldRate>
+			<Pair><zIndex>YIELD_SCIENCE</zIndex><iValue>10</iValue></Pair>
+			<Pair><zIndex>YIELD_MONEY</zIndex><iValue>10</iValue></Pair>
+		</aiYieldRate>
+		<aiYieldRateDefending>
+			<Pair><zIndex>YIELD_TRAINING</zIndex><iValue>10</iValue></Pair>
+		</aiYieldRateDefending>
+		<aiUnitCostModifier>
+			<Pair><zIndex>UNIT_SETTLER</zIndex><iValue>25</iValue></Pair>
+		</aiUnitCostModifier>
+	</Entry>
+	<Entry>
+		<zType>EFFECTCITY_ISRAEL_EL_SHADAI</zType>
+		<Name>TEXT_EFFECTCITY_ISRAEL_EL_SHADAI</Name>
+		<aeFreeEffectUnit>
+			<zValue>EFFECTUNIT_HEALER</zValue>
+		</aeFreeEffectUnit>
+	</Entry>
+</Root>

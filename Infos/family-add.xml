@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>FAMILY_ISRAEL_LEVIIM</zType>
+		<Name>TEXT_FAMILY_ISRAEL_LEVIIM</Name>
+		<TeamColor>TEAMCOLOR_NATION_ISRAEL_KINGDOM</TeamColor>
+		<iColorIndex>0</iColorIndex>
+		<FamilyClass>FAMILYCLASS_PATRONS</FamilyClass>
+		<FirstCityName>CITYNAME_ISRAEL_JERUSALEM</FirstCityName>
+		<abNation><Pair><zIndex>NATION_ISRAEL_KINGDOM</zIndex><bValue>1</bValue></Pair></abNation>
+	</Entry>
+	<Entry>
+		<zType>FAMILY_ISRAEL_ZAKAINIM</zType>
+		<Name>TEXT_FAMILY_ISRAEL_ZAKAINIM</Name>
+		<TeamColor>TEAMCOLOR_NATION_ISRAEL_KINGDOM</TeamColor>
+		<iColorIndex>1</iColorIndex>
+		<FamilyClass>FAMILYCLASS_SAGES</FamilyClass>
+		<FirstCityName>CITYNAME_ISRAEL_SHECHEM</FirstCityName>
+		<abNation><Pair><zIndex>NATION_ISRAEL_KINGDOM</zIndex><bValue>1</bValue></Pair></abNation>
+	</Entry>
+	<Entry>
+		<zType>FAMILY_ISRAEL_MELACHIM</zType>
+		<Name>TEXT_FAMILY_ISRAEL_MELACHIM</Name>
+		<TeamColor>TEAMCOLOR_NATION_ISRAEL_KINGDOM</TeamColor>
+		<iColorIndex>2</iColorIndex>
+		<FamilyClass>FAMILYCLASS_STATESMEN</FamilyClass>
+		<FirstCityName>CITYNAME_ISRAEL_HEBRON</FirstCityName>
+		<abNation><Pair><zIndex>NATION_ISRAEL_KINGDOM</zIndex><bValue>1</bValue></Pair></abNation>
+	</Entry>
+	<Entry>
+		<zType>FAMILY_ISRAEL_SHOFTIM</zType>
+		<Name>TEXT_FAMILY_ISRAEL_SHOFTIM</Name>
+		<TeamColor>TEAMCOLOR_NATION_ISRAEL_KINGDOM</TeamColor>
+		<iColorIndex>3</iColorIndex>
+		<FamilyClass>FAMILYCLASS_CHAMPIONS</FamilyClass>
+		<FirstCityName>CITYNAME_ISRAEL_SHILOH</FirstCityName>
+		<abNation><Pair><zIndex>NATION_ISRAEL_KINGDOM</zIndex><bValue>1</bValue></Pair></abNation>
+	</Entry>
+</Root>

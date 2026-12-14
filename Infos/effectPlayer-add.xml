@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>EFFECTPLAYER_NATION_ISRAEL_KINGDOM</zType>
+		<Name>TEXT_NATION_ISRAEL_KINGDOM</Name>
+		<EffectCity>EFFECTCITY_NATION_ISRAEL_KINGDOM</EffectCity>
+		<EffectUnit>EFFECTUNIT_GUARD1</EffectUnit>
+		<StateReligionEffectCity>EFFECTCITY_RELIGION_JUDAISM_STATE</StateReligionEffectCity>
+	</Entry>
+</Root>

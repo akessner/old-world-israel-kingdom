@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>EFFECTUNIT_MACCABEE_FLANKING</zType>
+		<GenderedName>GENDERED_TEXT_EFFECTUNIT_MACCABEE_FLANKING</GenderedName>
+		<zIconName>EFFECTUNIT_HIGHLANDER</zIconName>
+		<iFlankingAttackModifier>20</iFlankingAttackModifier>
+		<abUnitTraitValid>
+			<Pair>
+				<zIndex>UNITTRAIT_RANGED</zIndex>
+				<bValue>1</bValue>
+			</Pair>
+		</abUnitTraitValid>
+	</Entry>
+</Root>

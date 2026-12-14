@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<ModInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <displayName>Israel Kingdom</displayName>
+  <modpicture>Israel.jpg</modpicture>
+  <description>Israel Kingdom is a continuous House of Israel civilization inspired by the biblical, Judean, Hasmonean, and Herodian periods.
+   It favors Judaism, law, learning, gold, and strong defensive cities while making expansion more deliberate. 
+   One Israelite dynasty and four families represent the historical and institutional arc from Jacob through Herod; the Jacob-led roster begins with Rachel, Leah, Joseph, Judah, Benjamin, and Levi and is designed to continue across the ages through reform rather than scripted restoration. 
+   It adds a Trapping-tier Benjamite Slinger, a stronger Archer-tier Israelite Slinger, and stealthy Maccabees who fight effectively with flanking and in formation.
+   Israel is given a unique wonder called the Tabernacle which uses the same base-game shrine art as Solomon's temple.
+   Units reuse base-game visuals and require no DLC.
+   
+   This Mod was created with the assistance of Github Copilot and Adobe Firefly art generators.</description>
+  <author>Avi</author>
+  <modioID>0</modioID>
+  <modioFileID>0</modioFileID>
+  <modbuild>1.0.83082</modbuild>
+  <modversion>0.1.0</modversion>
+  <tags>Nation,Character,Family,Dynasty,Unit,GameInfo</tags>
+  <singlePlayer>true</singlePlayer>
+  <multiplayer>true</multiplayer>
+  <scenario>false</scenario>
+  <scenarioToggle>false</scenarioToggle>
+  <blocksMods>false</blocksMods>
+  <modDependencies />
+  <modIncompatibilities />
+  <modWhitelist />
+  <gameContentRequired>NONE</gameContentRequired>
+</ModInfo>

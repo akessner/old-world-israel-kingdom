@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>ASSET_SPRITE_SHEET_CHARACTER_JACOB_ADULT</zType>
+		<zAsset>israelassets/CHARACTER_JACOB_ADULT</zAsset>
+	</Entry>
+	<Entry>
+		<zType>ASSET_SPRITE_SHEET_CHARACTER_JACOB_TEEN</zType>
+		<zAsset>israelassets/CHARACTER_JACOB_TEEN</zAsset>
+	</Entry>
+	<Entry>
+		<zType>ASSET_SPRITE_SHEET_CHARACTER_JACOB_SENIOR</zType>
+		<zAsset>israelassets/CHARACTER_JACOB_SENIOR</zAsset>
+	</Entry>
+	<Entry>
+		<zType>ASSET_SPRITE_SHEET_CHARACTER_SELECT_JACOB</zType>
+		<zAsset>israelassets/CHARACTER_SELECT_JACOB</zAsset>
+	</Entry>
+	<Entry>
+		<zType>ASSET_SPRITE_SHEET_PORTRAIT_BACKGROUND_ISRAEL</zType>
+		<zAsset>israelassets/PORTRAIT_BACKGROUND_ISRAEL</zAsset>
+	</Entry>
+</Root>

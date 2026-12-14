@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>DYNASTY_ISRAELITE</zType>
+		<!-- Keep the dynasty identity Israelite, but display Jacob as the starting name. -->
+		<Name>TEXT_NAME_ISRAEL_JACOB</Name>
+		<LeaderStory>TEXT_DYNASTY_ISRAELITE_STORY</LeaderStory>
+		<Nation>NATION_ISRAEL_KINGDOM</Nation>
+		<Founder>CHARACTER_ISRAEL_JACOB</Founder>
+		<FirstRuler>CHARACTER_ISRAEL_JACOB</FirstRuler>
+		<FirstCityName>CITYNAME_ISRAEL_JERUSALEM</FirstCityName>
+		<PreferredReligion>RELIGION_JUDAISM</PreferredReligion>
+	</Entry>
+</Root>

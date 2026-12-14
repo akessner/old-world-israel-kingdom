@@ -1,0 +1,50 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.15f1
+CRC: 2154389497
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9572546ca28d89f92a70b0ad65ea6121
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 83dcdc39dcf43880361e57ac1e53708d
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: eb324a5ee9bfe68f65c55a6c938a3038
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 84a92b25f83d49b9bc132d206b370281, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_SpriteCharacter
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_SpriteGlyph
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.FaceInfo
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.GlyphMetrics
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.GlyphRect
+Assets:
+- Assets/CHARACTER_SELECT_JACOB.png
+- Assets/PORTRAIT_BACKGROUND_ISRAEL.asset
+- Assets/PORTRAIT_BACKGROUND_ISRAEL.png
+- Assets/CHARACTER_JACOB_SENIOR.asset
+- Assets/CHARACTER_JACOB_SENIOR.png
+- Assets/CHARACTER_JACOB_TEEN.png
+- Assets/CHARACTER_JACOB_ADULT.asset
+- Assets/CHARACTER_JACOB_TEEN.asset
+- Assets/CHARACTER_JACOB_ADULT.png
+- Assets/CHARACTER_SELECT_JACOB.asset
+Dependencies: []

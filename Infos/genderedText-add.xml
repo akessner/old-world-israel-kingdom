@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>GENDERED_TEXT_NATION_ISRAEL_KINGDOM</zType>
+		<Texts>
+			<Pair>
+				<zIndex>GRAMMATICAL_GENDER_MASCULINE</zIndex>
+				<zValue>TEXT_NATION_ISRAEL_KINGDOM</zValue>
+			</Pair>
+			<Pair>
+				<zIndex>GRAMMATICAL_GENDER_FEMININE</zIndex>
+				<zValue>TEXT_NATION_ISRAEL_KINGDOM_F</zValue>
+			</Pair>
+		</Texts>
+	</Entry>
+	<Entry>
+		<zType>GENDERED_TEXT_EFFECTUNIT_MACCABEE_FLANKING</zType>
+		<Texts>
+			<Pair>
+				<zIndex>GRAMMATICAL_GENDER_MASCULINE</zIndex>
+				<zValue>TEXT_EFFECTUNIT_MACCABEE_FLANKING</zValue>
+			</Pair>
+			<Pair>
+				<zIndex>GRAMMATICAL_GENDER_FEMININE</zIndex>
+				<zValue>TEXT_EFFECTUNIT_MACCABEE_FLANKING_F</zValue>
+			</Pair>
+		</Texts>
+	</Entry>
+</Root>

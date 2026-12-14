@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>SUBJECT_PLAYER_ISRAEL_KINGDOM</zType>
+		<Class>SUBJECTCLASS_PLAYER</Class>
+		<NationPrereq>NATION_ISRAEL_KINGDOM</NationPrereq>
+	</Entry>
+	<Entry>
+		<zType>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</zType>
+		<Class>SUBJECTCLASS_CITY</Class>
+		<ImprovementCity>IMPROVEMENT_TEMPLE_JUDAISM</ImprovementCity>
+	</Entry>
+	<Entry>
+		<zType>SUBJECT_CITY_ISRAEL_TABERNACLE</zType>
+		<Class>SUBJECTCLASS_CITY</Class>
+		<ImprovementCity>IMPROVEMENT_ISRAEL_TABERNACLE</ImprovementCity>
+	</Entry>
+</Root>

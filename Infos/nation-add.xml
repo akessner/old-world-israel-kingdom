@@ -29,7 +29,6 @@
 			<zValue>TECH_ADMINISTRATION</zValue>
 			<zValue>TECH_LABOR_FORCE</zValue>
 		</aeStartingTech>
-		<aeStartingLaw><zValue>LAW_LEGAL_CODE</zValue></aeStartingLaw>
 		<aeUnitNotValid>
 			<zValue>UNIT_SLINGER</zValue>
 			<zValue>UNIT_ARCHER</zValue>

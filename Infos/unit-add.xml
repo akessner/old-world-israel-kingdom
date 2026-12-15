@@ -15,15 +15,15 @@
 			<zValue>FORMATION_DEFAULT_WATER</zValue>
 		</aeFormations>
 		<UnitCycle>UNITCYCLE_MILITARY_RANGED</UnitCycle>
-		<NationPrereq>NATION_ISRAEL_KINGDOM</NationPrereq>
 		<TechPrereq>TECH_TRAPPING</TechPrereq>
+		<NationPrereq>NATION_ISRAEL_KINGDOM</NationPrereq>
 		<ProductionType>YIELD_TRAINING</ProductionType>
 		<iMovement>2</iMovement>
 		<iVision>4</iVision>
 		<iFatigue>3</iFatigue>
-		<iStrength>45</iStrength>
+		<iStrength>50</iStrength>
 		<iRangeMax>2</iRangeMax>
-		<iHPMax>25</iHPMax>
+		<iHPMax>20</iHPMax>
 		<iProduction>55</iProduction>
 		<fAttackDuration>2</fAttackDuration>
 		<bOutsideOpinion>1</bOutsideOpinion>
@@ -59,6 +59,7 @@
 			<zValue>UNITTRAIT_RANGED</zValue>
 			<zValue>UNITTRAIT_INFANTRY</zValue>
 			<zValue>UNITTRAIT_PROMOTABLE</zValue>
+			<zValue>UNITTRAIT_ISRAELITE_DEFENDER</zValue>
 		</aeUnitTrait>
 	</Entry>
 	<Entry>
@@ -76,9 +77,9 @@
 			<zValue>FORMATION_DEFAULT_WATER</zValue>
 		</aeFormations>
 		<UnitCycle>UNITCYCLE_MILITARY_RANGED</UnitCycle>
+		<TechPrereq>TECH_COMPOSITE_BOW</TechPrereq>
 		<NationPrereq>NATION_ISRAEL_KINGDOM</NationPrereq>
 		<CulturePrereq>CULTURE_DEVELOPING</CulturePrereq>
-		<TechPrereq>TECH_COMPOSITE_BOW</TechPrereq>
 		<ProductionType>YIELD_TRAINING</ProductionType>
 		<iMovement>2</iMovement>
 		<iVision>4</iVision>
@@ -122,6 +123,7 @@
 			<zValue>UNITTRAIT_RANGED</zValue>
 			<zValue>UNITTRAIT_INFANTRY</zValue>
 			<zValue>UNITTRAIT_PROMOTABLE</zValue>
+			<zValue>UNITTRAIT_ISRAELITE_DEFENDER</zValue>
 		</aeUnitTrait>
 	</Entry>
 	<Entry>
@@ -139,16 +141,16 @@
 			<zValue>FORMATION_DEFAULT_WATER</zValue>
 		</aeFormations>
 		<UnitCycle>UNITCYCLE_MILITARY_RANGED</UnitCycle>
+		<TechPrereq>TECH_BATTLELINE</TechPrereq>
 		<NationPrereq>NATION_ISRAEL_KINGDOM</NationPrereq>
 		<CulturePrereq>CULTURE_STRONG</CulturePrereq>
-		<TechPrereq>TECH_BATTLELINE</TechPrereq>
 		<ProductionType>YIELD_TRAINING</ProductionType>
 		<iMovement>2</iMovement>
 		<iVision>4</iVision>
 		<iFatigue>2</iFatigue>
 		<iStrength>80</iStrength>
 		<iRangeMax>3</iRangeMax>
-		<iHPMax>35</iHPMax>
+		<iHPMax>30</iHPMax>
 		<iProduction>100</iProduction>
 		<fAttackDuration>2</fAttackDuration>
 		<bOutsideOpinion>1</bOutsideOpinion>
@@ -182,6 +184,7 @@
 			<zValue>UNITTRAIT_RANGED</zValue>
 			<zValue>UNITTRAIT_INFANTRY</zValue>
 			<zValue>UNITTRAIT_PROMOTABLE</zValue>
+			<zValue>UNITTRAIT_ISRAELITE_DEFENDER</zValue>
 		</aeUnitTrait>
 		<aeEffectUnit>
             <zValue>EFFECTUNIT_MACCABEE_FLANKING</zValue>

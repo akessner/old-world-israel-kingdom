@@ -12,4 +12,16 @@
 			</Pair>
 		</abUnitTraitValid>
 	</Entry>
+	<Entry>
+		<zType>EFFECTUNIT_ISRAELITE_DEFENSE</zType>
+		<GenderedName>GENDERED_TEXT_EFFECTUNIT_ISRAELITE_DEFENSE</GenderedName>
+		<zIconName>EFFECTUNIT_GUARD3</zIconName>
+		<iDefenseModifier>20</iDefenseModifier>
+		<abUnitTraitValid>
+			<Pair>
+				<zIndex>UNITTRAIT_ISRAELITE_DEFENDER</zIndex>
+				<bValue>1</bValue>
+			</Pair>
+		</abUnitTraitValid>
+	</Entry>
 </Root>

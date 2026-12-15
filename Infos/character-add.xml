@@ -5,8 +5,8 @@
 		<Gender>GENDER_MALE</Gender>
 		<FirstName>NAME_ISRAEL_JACOB</FirstName>
 		<PreferredPortrait>CHARACTER_PORTRAIT_ISRAEL_JACOB</PreferredPortrait>
-		<CharacterSelectPortrait>CHARACTER_SELECT_JACOB</CharacterSelectPortrait>
 		<Title>TITLE_LEADER</Title>
+		<CharacterSelectPortrait>CHARACTER_SELECT_JACOB</CharacterSelectPortrait>
 		<aePlayerDynasties><zValue>DYNASTY_ISRAELITE</zValue></aePlayerDynasties>
 		<Nation>NATION_ISRAEL_KINGDOM</Nation>
 		<Religion>RELIGION_JUDAISM</Religion>

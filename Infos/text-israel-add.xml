@@ -48,100 +48,103 @@
 	<Entry><zType>TEXT_UNIT_MACCABEES</zType><en-US>Maccabee~a Maccabee~Maccabees</en-US></Entry>
 	<Entry><zType>TEXT_EFFECTUNIT_MACCABEE_FLANKING</zType><en-US>Maccabee Tactics</en-US></Entry>
 	<Entry><zType>TEXT_EFFECTUNIT_MACCABEE_FLANKING_F</zType><en-US>Maccabee Tactics</en-US></Entry>
+	<Entry><zType>TEXT_UNITTRAIT_ISRAELITE_DEFENDER</zType><en-US>Israelite Defender</en-US></Entry>
+	<Entry><zType>TEXT_EFFECTUNIT_ISRAELITE_DEFENSE</zType><en-US>Israelite Defense</en-US></Entry>
+	<Entry><zType>TEXT_EFFECTUNIT_ISRAELITE_DEFENSE_F</zType><en-US>Israelite Defense</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_BETHEL_TITLE</zType><en-US>The Dream at Bethel</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_BETHEL</zType><en-US>A wilderness vision describes a stairway joining earth and heaven in a dream. It promises that a scattered household will become a people, and that this land will matter to generations yet unborn. What should a people carry forward first: the covenant's laws, or the memory that binds its members together?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_BETHEL</zType><en-US>Beneath an open desert sky, a ladder of light bridges earth and heaven in a waking dream. From a single tented household, a promise takes root: that a wandering line will strike deep into this soil and endure. Which anchor holds a young people truer—binding obligations carved into law, or the shared story carried in every hearth?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSEPH_TITLE</zType><en-US>A Household Reunited</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSEPH</zType><en-US>A remembered tale tells of a family reunited at a distant court during famine after a bitter betrayal. A younger son, who rose from hardship to serve the ruler, offers refuge and grain to his household. The account connects the pain of division with the wisdom that helped a people endure. Should we honor its lessons through learning, or strengthen the stores that sustain a community?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSEPH</zType><en-US>Famine drives hungry brothers to a foreign palace, only to stand before the kinsman they once cast away. Now seated near the throne, he holds the keys to the granaries—and the power to heal an old wound or answer betrayal in kind. Should we invest in counsel and foresight, or fill the storehouses against lean years ahead?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXODUS_TITLE</zType><en-US>The Journey from Bondage</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXODUS</zType><en-US>The Exodus story recounts a people leaving slavery in a foreign land and receiving the law at Sinai. Freedom comes with obligations: judge fairly, remember the stranger, and keep faith through hardship. The account joins liberation with the duty to preserve it. Should we teach the law to every generation, or prepare to defend our freedom?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXODUS</zType><en-US>Salt wind, desert dust, and thunder on a smoking peak mark the turning from servitude to covenant. Freedom brings weightier duties: to guard the vulnerable, keep faith under strain, and live by a hard-won code. Do we pass down the law through teaching, or temper our strength to keep what we have won?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JUDGES_TITLE</zType><en-US>In the Days of the Judges</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JUDGES</zType><en-US>Stories recall tribes rallying behind judges in times of danger. A prophetess summons the people to action, while another judge faces a stronger host with a smaller force. These episodes praise courage and ask how tribes can act together without a permanent crown. Should we preserve shared counsel and custom, or keep a reserve ready for sudden danger?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JUDGES</zType><en-US>No crowned king sits on a throne, yet danger keeps testing the hill country. A prophetess calls scattered clans to muster, while a lean band outmaneuvers a heavier host in narrow passes. How do we answer the next alarm—by rallying elders in shared council, or keeping blades honed for sudden raids?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_KING_TITLE</zType><en-US>A King for Israel</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_KING</zType><en-US>Tribal elders ask for a king to lead them in battle and represent them among neighboring peoples. A prophet warns that royal power can become a burden, yet the people seek a single banner. In any age, treaties with neighboring tribes may temper threats, while counsel and law bind a realm together. Should royal authority answer to counsel and law, or should a guard be raised to protect the tribes?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_KING</zType><en-US>Elders clamor for a sovereign who can march at the front and speak for all tribes before rival powers. A stern warning echoes against unchecked thrones, yet unity calls for a single standard. Should we tether the crown to law and counsel, or raise a household guard to command the field?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID_TITLE</zType><en-US>Hamakom, Seat of the Kingdom</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID</zType><en-US>Memory preserves the account of a place becoming the seat of a united kingdom. Hamakom—the place—could draw the tribes together as roads, walls, and a royal court gave the realm a common center. Should we coordinate the realm through royal orders, or encourage merchants and builders to bring prosperity?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID</zType><en-US>High on a ridge between highlands and lowlands, a stronghold becomes the beating heart of a realm. Roads converge, walls rise, and rival clans begin to see a common capital instead of separate hills. Do we bind the kingdom through royal decrees, or draw merchants and master-builders to make the center thrive?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_TEMPLE_TITLE</zType><en-US>A House for the Name</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_TEMPLE</zType><en-US>The great Temple is remembered as a center of worship and a monument to the kingdom's reach. Its builders brought stone and cedar through trade, and its courts gathered pilgrims, priests, and rulers. Such a work could teach and unify, but it required skill and resources. Should we endow study and craftsmanship, or strengthen the trade that supplies great projects?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_TEMPLE</zType><en-US>Lebanese cedar and dressed limestone turn ambition into a sanctuary of bronze, gold, and stone. Pilgrims cross borders to gather in its courts, turning devotion into a civic magnet. Where should our efforts go—into enduring craft and scholarship, or into the trade routes that keep great works supplied?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DIVISION_TITLE</zType><en-US>A City's Tax Grievance</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DIVISION</zType><en-US>A city council warns that the royal tax levy has grown too heavy and threatens to withhold its payments. Its leaders say the people may reject the crown's authority unless their grievance is heard. The dispute could spread if ignored. How should we answer the city and settle the matter before it grows into open rebellion?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DIVISION</zType><en-US>Delegates from a restive city lay a blunt ultimatum before the court: ease the burden of tribute, or watch loyalty fracture. Left to fester, one city's defiance could split the realm in two. How do we answer before sparks catch dry timber?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXILE_TITLE</zType><en-US>Far from Home</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXILE</zType><en-US>Threats from powerful kingdoms drove families from their homes to distant lands. As households departed, their communities dwindled. Far from home, the scattered people preserved songs, laws, and stories; memory itself became a kind of homeland. Should we support scholars who gather these teachings, or strengthen the civic bonds that sustain a people?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXILE</zType><en-US>Imperial conquest scatters households along riverbanks far from familiar hills and shrines. Without city gates or temple courts, songs, prayers, and rulings become portable sanctuaries. Should we gather and safeguard our teachings, or knit dispersed families into tight-knit civic communities?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RETURN_TITLE</zType><en-US>Return and Restoration</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RETURN</zType><en-US>Custom records families returning to their ancestral homes and helping restore a city's temple and civic life. As people came home, their community grew again. The people renewed their institutions and sanctuaries while navigating pressure from powerful neighbors. Should we celebrate the customs that endured, or restore livelihoods through trade and enterprise?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RETURN</zType><en-US>Returnees pick through charred stones and overgrown fields, determined to raise altars and neighborhoods anew. Neighboring governors watch closely while every returned family brings fresh hands—and fresh needs. Do we revive ancient rites first, or rebuild livelihoods through trade and enterprise?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_MACCABEE_TITLE</zType><en-US>Revolt and Rededication</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_MACCABEE</zType><en-US>Tradition recalls a priestly family resisting Seleucid influence and rededicating the Temple. Their struggle joined defense of local customs with debate over identity and law. Shall we honor those who fought for their traditions, or strengthen the learning they sought to preserve?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_MACCABEE</zType><en-US>Defiance ignites in the hills as a priestly clan rejects imposed customs and cleanses a defiled sanctuary. Guerrilla grit and fierce debate over heritage collide at a crossroads of survival. Should we honor the warriors who fought for our independence, or anchor the future in public law and schools?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD_TITLE</zType><en-US>A Monumental Temple</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD</zType><en-US>A royal building program enlarged the Temple complex on a scale that astonished the ancient world. The ambitious work displayed great wealth amid Roman influence and local rivalries. Do we remember the project for its grandeur, or for the learning and traditions that endured beyond any ruler?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_BETHEL_0</zType><en-US>Set covenant principles in public law.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_BETHEL_1</zType><en-US>Keep the vision alive in shared memory.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSEPH_0</zType><en-US>Support the scribes and interpreters.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSEPH_1</zType><en-US>Strengthen household stores and sustain growth.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXODUS_0</zType><en-US>Teach the law in every generation.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXODUS_1</zType><en-US>Train to defend our freedom.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JUDGES_0</zType><en-US>Gather the tribes in common counsel.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JUDGES_1</zType><en-US>Keep a reserve ready for sudden danger.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_KING_0</zType><en-US>Bind the crown to counsel and law.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_KING_1</zType><en-US>Raise a royal guard for the tribes.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_0</zType><en-US>Issue orders to coordinate the realm.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_1</zType><en-US>Open our markets to merchants and builders.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_TEMPLE_0</zType><en-US>Endow study and craftsmanship.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_TEMPLE_1</zType><en-US>Secure the cedar and stone trade.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DIVISION_0</zType><en-US>Lower the levy; the city renews its loyalty to the crown.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DIVISION_1</zType><en-US>Negotiate fair terms; the city accepts the settlement and remains in the kingdom.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXILE_0</zType><en-US>Support scholars who gather songs and teachings.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXILE_1</zType><en-US>Organize the community's civic institutions.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RETURN_0</zType><en-US>Celebrate the restored traditions.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RETURN_1</zType><en-US>Restore livelihoods through trade and enterprise.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_MACCABEE_0</zType><en-US>Honor the revolt's defenders.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_MACCABEE_1</zType><en-US>Keep the law and schools in public life.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_0</zType><en-US>Turn the monumental works toward prosperity.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_1</zType><en-US>Remember the learning that outlasted kings.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD</zType><en-US>Colossal retaining walls and gleaming colonnades remake the skyline on a scale that stuns travelers from across the sea. Marble and gold shine brightly, even as Rome casts a long shadow over every stone. Do we turn this grandeur toward lasting prosperity, or cherish the learning that outlives every dynasty?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_BETHEL_0</zType><en-US>Codify the covenant into public law.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_BETHEL_1</zType><en-US>Carry the dream forward in living memory.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSEPH_0</zType><en-US>Back wise counsel and royal scribes.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSEPH_1</zType><en-US>Stockpile grain and expand household reserves.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXODUS_0</zType><en-US>Make the law a living inheritance for all.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXODUS_1</zType><en-US>Drill our people to defend their liberty.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JUDGES_0</zType><en-US>Summon the elders in common council.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JUDGES_1</zType><en-US>Hold a strike force ready for sudden danger.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_KING_0</zType><en-US>Subordinate the crown to law and council.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_KING_1</zType><en-US>Raise a sworn royal guard for the realm.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_0</zType><en-US>Centralize command through royal decrees.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_1</zType><en-US>Invite merchants and builders to enrich the capital.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_TEMPLE_0</zType><en-US>Patronize scholars, artisans, and master builders.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_TEMPLE_1</zType><en-US>Secure long-range timber and stone supply lines.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DIVISION_0</zType><en-US>Cut the tribute and win back eager loyalty.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DIVISION_1</zType><en-US>Strike a fair compromise to keep the city in the fold.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXILE_0</zType><en-US>Preserve songs, rulings, and scripture in exile.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXILE_1</zType><en-US>Organize self-reliant civic councils abroad.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RETURN_0</zType><en-US>Rekindle public worship and ancestral rites.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RETURN_1</zType><en-US>Revive trade, crafts, and household livelihoods.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_MACCABEE_0</zType><en-US>Honor the fighters who broke the yoke.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_MACCABEE_1</zType><en-US>Anchor the realm in law, liturgy, and study.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_0</zType><en-US>Channel the building boom into civic wealth.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_1</zType><en-US>Invest in the schools and teachings that outlast kings.</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING_TITLE</zType><en-US>Grain for the Stranger</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING</zType><en-US>A familiar tale describes a widow from Moab gleaning behind harvesters in the fields of a prosperous landowner. The law leaves grain for the poor and the stranger, and the landowner's kindness helps form a new household. Should we provide for vulnerable households, or honor the example through public memory?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING</zType><en-US>At harvest time, a lone newcomer from Moab follows behind the reapers, gathering what the field spares. An openhanded landowner sees more than charity in her grit—a chance to weave a new family into the community. Should we widen aid for those in need, or lift up her loyalty as a public example?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING_TITLE</zType><en-US>The Shepherd and the Giant</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING</zType><en-US>A familiar account tells how a young shepherd faced a giant with a sling rather than armor. It celebrates courage and resourcefulness in the face of a stronger foe. Should our captains drill troops in unconventional tactics, or let poets keep the deed alive?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING</zType><en-US>Facing a towering champion across the valley, a young shepherd casts aside heavy bronze armor for a smooth stone and a sling. Speed, poise, and steady aim turn overwhelming size into a sudden opening. Do we drill light skirmishers and scouts, or let minstrels immortalize the feat?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL_TITLE</zType><en-US>Counsel Before Conflict</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL</zType><en-US>After a wealthy landowner refuses a request, a wise envoy rides out with provisions and a plea for restraint. Her words prevent bloodshed and persuade a rival to turn aside. The episode shows how timely diplomacy can accomplish what force cannot. Should we establish skilled diplomatic practice, or pay for a generous settlement?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL</zType><en-US>A churlish refusal has set armed men riding hard for revenge, until an envoy meets them on the road with bread, wine, and calm reason. Sharp words and timely generosity turn a blood feud aside before a single sword is drawn. Should we build a corps of skilled envoys, or buy peace with a generous settlement?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT_TITLE</zType><en-US>A Difficult Judgment</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT</zType><en-US>Two women bring a bitter dispute before the royal court, each claiming the same child. The ruler's test reveals the true mother's compassion, and the judgment becomes famous. Should we train judges to weigh testimony carefully, or proclaim the tale as an example of wise rule?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT</zType><en-US>Two mothers stand before the seat of judgment with no witnesses, each claiming the living infant at her side. A razor-sharp test exposes which woman is willing to surrender her claim rather than see the child harmed. Should we train discerning magistrates, or hold the ruling up as a model of royal justice?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW_TITLE</zType><en-US>The Widow's Last Meal</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW</zType><en-US>Tradition tells of a drought and a widow at Zarephath who had only a little flour and oil when a prophet asked for food. The account remembers her hospitality and the provision that followed. Should we organize relief for households facing scarcity, or support those who preserve and teach the story?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW</zType><en-US>With rain withheld and jars nearly empty, a widow at Zarephath has barely enough flour and oil for one last hearth-cake when a prophet asks for food. Sharing from almost nothing becomes the pivot on which survival turns. Do we organize relief for households in scarcity, or support teachers who keep the story alive?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL_TITLE</zType><en-US>Water Beneath the City</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL</zType><en-US>Memory recalls preparations for a campaign by a powerful empire, including a rock-cut conduit that brought water into a city. The account highlights both defense and the civic works that sustain a settlement under threat. Should we train defenders for a long crisis, or organize public works to protect the water supply?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL</zType><en-US>As an empire's shadow lengthens over the frontier, pickaxes ring inside solid rock to draw a spring safely within city walls. Hidden water can keep a besieged town breathing long after outside wells are lost. Should we harden our garrison for a long siege, or fund civil engineering to secure water?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL_TITLE</zType><en-US>The Scroll in the Temple</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL</zType><en-US>During repairs to the Temple, workers discover a scroll of the law. The king hears its warnings, gathers the people, and renews the covenant. Should we renew laws throughout the realm, or fund scholars to study and teach the text?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL</zType><en-US>Repairs inside the sanctuary unearth a forgotten scroll of covenant law, shaking the court to its core. Hearing its charges, the ruler calls the realm to account and renews old commitments. Should we enforce sweeping legal reforms across the land, or endow academies of scribes and scholars?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA_TITLE</zType><en-US>A Plea Before the Persian King</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA</zType><en-US>A queen risks approaching a powerful neighboring ruler to plead for her people. Her courage turns hidden danger into a public appeal, and the deliverance is remembered at Purim. Should we keep the festival with public celebration, or send gifts to strengthen distant communities?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA</zType><en-US>Stepping unbidden toward a glittering throne carries the threat of sudden death, yet silence leaves a whole people exposed to ruin. Careful timing and quiet courage turn palace intrigue into a lifeline. Should we mark the deliverance with lively public feasts, or send gifts to bind distant communities together?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM_TITLE</zType><en-US>A Dream at a Foreign Court</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM</zType><en-US>A Judean scholar at a powerful foreign court asks for time, seeks wisdom with companions, and interprets the ruler's troubling dream. The tale links learning with steadfastness amid foreign influence. Should we support careful study, or preserve the teachings that sustained the community?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM</zType><en-US>At a glittering foreign court where a ruler's ominous dream unsettles every wise man, a Judean scholar asks for a brief reprieve and prays with close companions. Insight earned in quiet resolve unlocks a riddle that could make or break a career. Should we back scholars and interpreters, or guard the core teachings of the exiles?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL_TITLE</zType><en-US>Building City Walls</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL</zType><en-US>Communities facing threats and shortages build walls around their cities. Workers raise defenses while keeping watch together, turning shared danger into common purpose. Should we train a disciplined guard for the builders, or commit stone and labor to begin a wall project?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL</zType><en-US>Masons lay stone with one hand and keep a weapon within reach with the other as jeering neighbors watch for weakness. Shared peril turns ragged work crews into a disciplined front line. Should we post armed guards to protect builders, or commit stone and labor to push the wall forward?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS_TITLE</zType><en-US>The Law in Greek</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS</zType><en-US>Custom records that Judean scholars in Alexandria translated the law into Greek for a wider readership. The account celebrates learning and the meeting of languages, though its details are debated. Should we sponsor translators and teachers, or honor the communities that preserve the source texts?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS</zType><en-US>In bustling Alexandria, scholars weigh Greek phrases beside ancient Hebrew lines to open ancestral law to readers across the Mediterranean. Translation bridges worlds while sparking lively debate over nuance and fidelity. Should we fund translators and teachers, or honor the custodians of the original texts?</en-US></Entry>
 	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA_TITLE</zType><en-US>A Harbor at Caesarea</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA</zType><en-US>A great harbor at Caesarea used an artificial breakwater to face the open sea. The scale of the work displayed ambition and skill. Such a harbor could enrich a realm; should we open our markets to merchants, or train skilled crews for coastal works?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RUTH_GLEANING_0</zType><en-US>Expand support for the needy.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RUTH_GLEANING_1</zType><en-US>Commemorate the widow's loyalty.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_SLING_0</zType><en-US>Drill the sling-bearers and scouts.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_SLING_1</zType><en-US>Commission songs of the shepherd's courage.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_0</zType><en-US>Establish a standing practice of skilled diplomacy.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_1</zType><en-US>Pay for a generous settlement.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_0</zType><en-US>Train impartial judges.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_1</zType><en-US>Make the judgment a public lesson.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ELIJAH_WIDOW_0</zType><en-US>Provide grain to vulnerable households.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ELIJAH_WIDOW_1</zType><en-US>Support the keepers of the tradition.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_0</zType><en-US>Prepare the garrison for a siege.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_1</zType><en-US>Organize civic works to protect the water supply.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSIAH_SCROLL_0</zType><en-US>Renew the laws throughout the realm.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSIAH_SCROLL_1</zType><en-US>Endow the schools of the scribes.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ESTHER_PLEA_0</zType><en-US>Keep Purim with public celebration.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ESTHER_PLEA_1</zType><en-US>Send gifts to the scattered communities.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DANIEL_DREAM_0</zType><en-US>Support interpreters and scholars.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DANIEL_DREAM_1</zType><en-US>Preserve the exiles' teachings.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_NEHEMIAH_WALL_0</zType><en-US>Organize a watch for the builders.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_NEHEMIAH_WALL_1</zType><en-US>Commit stone and labor to build the city's walls.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_0</zType><en-US>Fund translation and study.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_1</zType><en-US>Honor the keepers of the source texts in public memory.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_CAESAREA_0</zType><en-US>Open our markets to merchants.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_CAESAREA_1</zType><en-US>Train the harbor crews and defenders.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA</zType><en-US>Sunk breakwaters and sweeping quays carve a deep-water port out of a windswept coast, welcoming ships that once bypassed the shore. Wealth and foreign sail arrive together at the water's edge. Do we open our markets wide to merchants, or train specialized crews for harbor and coastal works?</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RUTH_GLEANING_0</zType><en-US>Expand support and gleaning rights for the needy.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RUTH_GLEANING_1</zType><en-US>Honor the newcomer's loyalty in public memory.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_SLING_0</zType><en-US>Train agile slingers and light scouts.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_SLING_1</zType><en-US>Commission ballads of the shepherd's boldness.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_0</zType><en-US>Build a seasoned corps of envoys and peacemakers.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_1</zType><en-US>Offer a generous settlement to avert bloodshed.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_0</zType><en-US>Train sharp, impartial judges across the realm.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_1</zType><en-US>Proclaim the verdict as a benchmark of justice.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ELIJAH_WIDOW_0</zType><en-US>Distribute grain and oil to struggling households.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ELIJAH_WIDOW_1</zType><en-US>Support the storytellers and keepers of tradition.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_0</zType><en-US>Drill the garrison for a grueling siege.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_1</zType><en-US>Fund public works to secure the water supply.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSIAH_SCROLL_0</zType><en-US>Enforce renewed covenant laws across the realm.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSIAH_SCROLL_1</zType><en-US>Endow scribal schools to copy and teach the text.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ESTHER_PLEA_0</zType><en-US>Celebrate the deliverance with joyful public feasts.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ESTHER_PLEA_1</zType><en-US>Send gifts and aid to far-flung communities.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DANIEL_DREAM_0</zType><en-US>Back scholars, dream-interpreters, and advisors.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DANIEL_DREAM_1</zType><en-US>Safeguard the foundational teachings of the exiles.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_NEHEMIAH_WALL_0</zType><en-US>Assign armed guards to watch over the builders.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_NEHEMIAH_WALL_1</zType><en-US>Commit stone and labor to push the walls higher.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_0</zType><en-US>Fund translators, scholars, and cross-cultural study.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_1</zType><en-US>Honor the guardians of the original scrolls.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_CAESAREA_0</zType><en-US>Open the quays and markets to foreign merchants.</en-US></Entry>
+	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_CAESAREA_1</zType><en-US>Train harbor engineers, crews, and coast guards.</en-US></Entry>
 </Root>

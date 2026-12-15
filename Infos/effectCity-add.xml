@@ -3,8 +3,8 @@
 	<Entry>
 		<zType>EFFECTCITY_NATION_ISRAEL_KINGDOM</zType>
 		<Name>TEXT_NATION_ISRAEL_KINGDOM</Name>
-		<bSingle>1</bSingle>
 		<iCityHP>5</iCityHP>
+		<bSingle>1</bSingle>
 		<iStrengthModifier>10</iStrengthModifier>
 		<aiYieldRate>
 			<Pair><zIndex>YIELD_SCIENCE</zIndex><iValue>10</iValue></Pair>

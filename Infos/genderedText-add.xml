@@ -26,4 +26,17 @@
 			</Pair>
 		</Texts>
 	</Entry>
+	<Entry>
+		<zType>GENDERED_TEXT_EFFECTUNIT_ISRAELITE_DEFENSE</zType>
+		<Texts>
+			<Pair>
+				<zIndex>GRAMMATICAL_GENDER_MASCULINE</zIndex>
+				<zValue>TEXT_EFFECTUNIT_ISRAELITE_DEFENSE</zValue>
+			</Pair>
+			<Pair>
+				<zIndex>GRAMMATICAL_GENDER_FEMININE</zIndex>
+				<zValue>TEXT_EFFECTUNIT_ISRAELITE_DEFENSE_F</zValue>
+			</Pair>
+		</Texts>
+	</Entry>
 </Root>

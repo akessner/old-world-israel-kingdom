@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+	<Entry>
+		<zType>UNITTRAIT_ISRAELITE_DEFENDER</zType>
+		<Name>TEXT_UNITTRAIT_ISRAELITE_DEFENDER</Name>
+		<zIconName>UNITTRAIT_INFANTRY</zIconName>
+		<EffectUnit>EFFECTUNIT_ISRAELITE_DEFENSE</EffectUnit>
+	</Entry>
+</Root>

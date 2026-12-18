@@ -7,7 +7,9 @@
 		<PreferredPortrait>CHARACTER_PORTRAIT_ISRAEL_JACOB</PreferredPortrait>
 		<Title>TITLE_LEADER</Title>
 		<CharacterSelectPortrait>CHARACTER_SELECT_JACOB</CharacterSelectPortrait>
-		<aePlayerDynasties><zValue>DYNASTY_ISRAELITE</zValue></aePlayerDynasties>
+		<aePlayerDynasties>
+			<zValue>DYNASTY_ISRAELITE</zValue>
+		</aePlayerDynasties>
 		<Nation>NATION_ISRAEL_KINGDOM</Nation>
 		<Religion>RELIGION_JUDAISM</Religion>
 		<PreferredFamily>FAMILY_ISRAEL_MELACHIM</PreferredFamily>
@@ -23,7 +25,9 @@
 		<Gender>GENDER_FEMALE</Gender>
 		<FirstName>NAME_ISRAEL_RACHEL</FirstName>
 		<PreferredPortrait>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_04</PreferredPortrait>
-		<aePlayerDynasties><zValue>DYNASTY_ISRAELITE</zValue></aePlayerDynasties>
+		<aePlayerDynasties>
+			<zValue>DYNASTY_ISRAELITE</zValue>
+		</aePlayerDynasties>
 		<Nation>NATION_ISRAEL_KINGDOM</Nation>
 		<Religion>RELIGION_JUDAISM</Religion>
 		<PreferredFamily>FAMILY_ISRAEL_MELACHIM</PreferredFamily>
@@ -39,7 +43,9 @@
 		<Gender>GENDER_FEMALE</Gender>
 		<FirstName>NAME_ISRAEL_LEAH</FirstName>
 		<PreferredPortrait>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_03</PreferredPortrait>
-		<aePlayerDynasties><zValue>DYNASTY_ISRAELITE</zValue></aePlayerDynasties>
+		<aePlayerDynasties>
+			<zValue>DYNASTY_ISRAELITE</zValue>
+		</aePlayerDynasties>
 		<Nation>NATION_ISRAEL_KINGDOM</Nation>
 		<Religion>RELIGION_JUDAISM</Religion>
 		<PreferredFamily>FAMILY_ISRAEL_MELACHIM</PreferredFamily>
@@ -55,7 +61,9 @@
 		<Gender>GENDER_MALE</Gender>
 		<FirstName>NAME_ISRAEL_JUDAH</FirstName>
 		<PreferredPortrait>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_03</PreferredPortrait>
-		<aePlayerDynasties><zValue>DYNASTY_ISRAELITE</zValue></aePlayerDynasties>
+		<aePlayerDynasties>
+			<zValue>DYNASTY_ISRAELITE</zValue>
+		</aePlayerDynasties>
 		<Nation>NATION_ISRAEL_KINGDOM</Nation>
 		<Religion>RELIGION_JUDAISM</Religion>
 		<PreferredFamily>FAMILY_ISRAEL_MELACHIM</PreferredFamily>
@@ -72,7 +80,9 @@
 		<Gender>GENDER_MALE</Gender>
 		<FirstName>NAME_ISRAEL_JOSEPH</FirstName>
 		<PreferredPortrait>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_02</PreferredPortrait>
-		<aePlayerDynasties><zValue>DYNASTY_ISRAELITE</zValue></aePlayerDynasties>
+		<aePlayerDynasties>
+			<zValue>DYNASTY_ISRAELITE</zValue>
+		</aePlayerDynasties>
 		<Nation>NATION_ISRAEL_KINGDOM</Nation>
 		<Religion>RELIGION_JUDAISM</Religion>
 		<PreferredFamily>FAMILY_ISRAEL_SHOFTIM</PreferredFamily>
@@ -88,7 +98,9 @@
 		<Gender>GENDER_MALE</Gender>
 		<FirstName>NAME_ISRAEL_BENJAMIN</FirstName>
 		<PreferredPortrait>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_04</PreferredPortrait>
-		<aePlayerDynasties><zValue>DYNASTY_ISRAELITE</zValue></aePlayerDynasties>
+		<aePlayerDynasties>
+			<zValue>DYNASTY_ISRAELITE</zValue>
+		</aePlayerDynasties>
 		<Nation>NATION_ISRAEL_KINGDOM</Nation>
 		<Religion>RELIGION_JUDAISM</Religion>
 		<PreferredFamily>FAMILY_ISRAEL_ZAKAINIM</PreferredFamily>
@@ -104,7 +116,9 @@
 		<Gender>GENDER_MALE</Gender>
 		<FirstName>NAME_ISRAEL_LEVI</FirstName>
 		<PreferredPortrait>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_05</PreferredPortrait>
-		<aePlayerDynasties><zValue>DYNASTY_ISRAELITE</zValue></aePlayerDynasties>
+		<aePlayerDynasties>
+			<zValue>DYNASTY_ISRAELITE</zValue>
+		</aePlayerDynasties>
 		<Nation>NATION_ISRAEL_KINGDOM</Nation>
 		<Religion>RELIGION_JUDAISM</Religion>
 		<PreferredFamily>FAMILY_ISRAEL_LEVIIM</PreferredFamily>

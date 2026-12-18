@@ -15,4 +15,9 @@
 		<Class>SUBJECTCLASS_CITY</Class>
 		<ImprovementCity>IMPROVEMENT_ISRAEL_TABERNACLE</ImprovementCity>
 	</Entry>
+	<Entry>
+		<zType>SUBJECT_TILE_ISRAEL_TABERNACLE</zType>
+		<Class>SUBJECTCLASS_TILE</Class>
+		<ImprovementTile>IMPROVEMENT_ISRAEL_TABERNACLE</ImprovementTile>
+	</Entry>
 </Root>

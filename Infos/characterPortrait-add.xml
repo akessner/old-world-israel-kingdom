@@ -4,11 +4,26 @@
 		<zType>CHARACTER_PORTRAIT_ISRAEL_JACOB</zType>
 		<Gender>GENDER_MALE</Gender>
 		<azAgeGroupSpriteNames>
-			<Pair><zIndex>CHARACTER_AGE_GROUP_BABY</zIndex><zValue>CHARACTER_JACOB_TEEN</zValue></Pair>
-			<Pair><zIndex>CHARACTER_AGE_GROUP_YOUTH</zIndex><zValue>CHARACTER_JACOB_TEEN</zValue></Pair>
-			<Pair><zIndex>CHARACTER_AGE_GROUP_TEEN</zIndex><zValue>CHARACTER_JACOB_TEEN</zValue></Pair>
-			<Pair><zIndex>CHARACTER_AGE_GROUP_ADULT</zIndex><zValue>CHARACTER_JACOB_ADULT</zValue></Pair>
-			<Pair><zIndex>CHARACTER_AGE_GROUP_SENIOR</zIndex><zValue>CHARACTER_JACOB_SENIOR</zValue></Pair>
+			<Pair>
+				<zIndex>CHARACTER_AGE_GROUP_BABY</zIndex>
+				<zValue>CHARACTER_JACOB_TEEN</zValue>
+			</Pair>
+			<Pair>
+				<zIndex>CHARACTER_AGE_GROUP_YOUTH</zIndex>
+				<zValue>CHARACTER_JACOB_TEEN</zValue>
+			</Pair>
+			<Pair>
+				<zIndex>CHARACTER_AGE_GROUP_TEEN</zIndex>
+				<zValue>CHARACTER_JACOB_TEEN</zValue>
+			</Pair>
+			<Pair>
+				<zIndex>CHARACTER_AGE_GROUP_ADULT</zIndex>
+				<zValue>CHARACTER_JACOB_ADULT</zValue>
+			</Pair>
+			<Pair>
+				<zIndex>CHARACTER_AGE_GROUP_SENIOR</zIndex>
+				<zValue>CHARACTER_JACOB_SENIOR</zValue>
+			</Pair>
 		</azAgeGroupSpriteNames>
 	</Entry>
 </Root>

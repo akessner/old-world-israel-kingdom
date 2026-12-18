@@ -25,10 +25,27 @@
 		<ReligionSpread>RELIGION_JUDAISM</ReligionSpread>
 		<EffectCity>EFFECTCITY_ISRAEL_EL_SHADAI</EffectCity>
 		<Specialist>SPECIALIST_ACOLYTE_1</Specialist>
-		<aiYieldCost><Pair><zIndex>YIELD_STONE</zIndex><iValue>40</iValue></Pair></aiYieldCost>
-		<aiYieldOutput><Pair><zIndex>YIELD_GROWTH</zIndex><iValue>10</iValue></Pair></aiYieldOutput>
-		<aiYieldPillage><Pair><zIndex>YIELD_STONE</zIndex><iValue>20</iValue></Pair></aiYieldPillage>
-		<TerrainValid><zValue>TERRAIN_TARGET_HABITABLE</zValue></TerrainValid>
+		<aiYieldCost>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldCost>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_GROWTH</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldOutput>
+		<aiYieldPillage>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldPillage>
+		<TerrainValid>
+			<zValue>TERRAIN_TARGET_HABITABLE</zValue>
+		</TerrainValid>
 	</Entry>
 	<Entry>
 		<zType>IMPROVEMENT_SHRINE_HASHEM</zType>
@@ -53,10 +70,27 @@
 		<NationPrereq>NATION_ISRAEL_KINGDOM</NationPrereq>
 		<ReligionSpread>RELIGION_JUDAISM</ReligionSpread>
 		<Specialist>SPECIALIST_ACOLYTE_1</Specialist>
-		<aiYieldCost><Pair><zIndex>YIELD_STONE</zIndex><iValue>40</iValue></Pair></aiYieldCost>
-		<aiYieldOutput><Pair><zIndex>YIELD_CULTURE</zIndex><iValue>20</iValue></Pair></aiYieldOutput>
-		<aiYieldPillage><Pair><zIndex>YIELD_STONE</zIndex><iValue>20</iValue></Pair></aiYieldPillage>
-		<TerrainValid><zValue>TERRAIN_TARGET_HABITABLE</zValue></TerrainValid>
+		<aiYieldCost>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldCost>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldOutput>
+		<aiYieldPillage>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldPillage>
+		<TerrainValid>
+			<zValue>TERRAIN_TARGET_HABITABLE</zValue>
+		</TerrainValid>
 	</Entry>
 	<Entry>
 		<zType>IMPROVEMENT_SHRINE_ADONAI_TZFAOT</zType>
@@ -81,10 +115,27 @@
 		<NationPrereq>NATION_ISRAEL_KINGDOM</NationPrereq>
 		<ReligionSpread>RELIGION_JUDAISM</ReligionSpread>
 		<Specialist>SPECIALIST_ACOLYTE_1</Specialist>
-		<aiYieldCost><Pair><zIndex>YIELD_STONE</zIndex><iValue>40</iValue></Pair></aiYieldCost>
-		<aiYieldOutput><Pair><zIndex>YIELD_MONEY</zIndex><iValue>200</iValue></Pair></aiYieldOutput>
-		<aiYieldPillage><Pair><zIndex>YIELD_STONE</zIndex><iValue>20</iValue></Pair></aiYieldPillage>
-		<TerrainValid><zValue>TERRAIN_TARGET_HABITABLE</zValue></TerrainValid>
+		<aiYieldCost>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldCost>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>200</iValue>
+			</Pair>
+		</aiYieldOutput>
+		<aiYieldPillage>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldPillage>
+		<TerrainValid>
+			<zValue>TERRAIN_TARGET_HABITABLE</zValue>
+		</TerrainValid>
 	</Entry>
 	<Entry>
 		<zType>IMPROVEMENT_SHRINE_EL_ELYON</zType>
@@ -109,10 +160,27 @@
 		<NationPrereq>NATION_ISRAEL_KINGDOM</NationPrereq>
 		<ReligionSpread>RELIGION_JUDAISM</ReligionSpread>
 		<Specialist>SPECIALIST_ACOLYTE_1</Specialist>
-		<aiYieldCost><Pair><zIndex>YIELD_STONE</zIndex><iValue>40</iValue></Pair></aiYieldCost>
-		<aiYieldOutput><Pair><zIndex>YIELD_SCIENCE</zIndex><iValue>10</iValue></Pair></aiYieldOutput>
-		<aiYieldPillage><Pair><zIndex>YIELD_STONE</zIndex><iValue>20</iValue></Pair></aiYieldPillage>
-		<TerrainValid><zValue>TERRAIN_TARGET_HABITABLE</zValue></TerrainValid>
+		<aiYieldCost>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+		</aiYieldCost>
+		<aiYieldOutput>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+		</aiYieldOutput>
+		<aiYieldPillage>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>20</iValue>
+			</Pair>
+		</aiYieldPillage>
+		<TerrainValid>
+			<zValue>TERRAIN_TARGET_HABITABLE</zValue>
+		</TerrainValid>
 	</Entry>
 	<Entry>
 		<zType>IMPROVEMENT_ISRAEL_TABERNACLE</zType>
@@ -136,12 +204,24 @@
 		<ReligionSpread>RELIGION_JUDAISM</ReligionSpread>
 		<Specialist>SPECIALIST_PRIEST_1</Specialist>
 		<aiYieldCost>
-			<Pair><zIndex>YIELD_CIVICS</zIndex><iValue>100</iValue></Pair>
-			<Pair><zIndex>YIELD_STONE</zIndex><iValue>600</iValue></Pair>
+			<Pair>
+				<zIndex>YIELD_CIVICS</zIndex>
+				<iValue>100</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_STONE</zIndex>
+				<iValue>600</iValue>
+			</Pair>
 		</aiYieldCost>
 		<aiYieldOutput>
-			<Pair><zIndex>YIELD_CULTURE</zIndex><iValue>40</iValue></Pair>
-			<Pair><zIndex>YIELD_MONEY</zIndex><iValue>200</iValue></Pair>
+			<Pair>
+				<zIndex>YIELD_CULTURE</zIndex>
+				<iValue>40</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>200</iValue>
+			</Pair>
 		</aiYieldOutput>
 	</Entry>
 </Root>

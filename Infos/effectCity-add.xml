@@ -7,14 +7,26 @@
 		<bSingle>1</bSingle>
 		<iStrengthModifier>10</iStrengthModifier>
 		<aiYieldRate>
-			<Pair><zIndex>YIELD_SCIENCE</zIndex><iValue>10</iValue></Pair>
-			<Pair><zIndex>YIELD_MONEY</zIndex><iValue>10</iValue></Pair>
+			<Pair>
+				<zIndex>YIELD_SCIENCE</zIndex>
+				<iValue>10</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>YIELD_MONEY</zIndex>
+				<iValue>10</iValue>
+			</Pair>
 		</aiYieldRate>
 		<aiYieldRateDefending>
-			<Pair><zIndex>YIELD_TRAINING</zIndex><iValue>10</iValue></Pair>
+			<Pair>
+				<zIndex>YIELD_TRAINING</zIndex>
+				<iValue>10</iValue>
+			</Pair>
 		</aiYieldRateDefending>
 		<aiUnitCostModifier>
-			<Pair><zIndex>UNIT_SETTLER</zIndex><iValue>25</iValue></Pair>
+			<Pair>
+				<zIndex>UNIT_SETTLER</zIndex>
+				<iValue>25</iValue>
+			</Pair>
 		</aiUnitCostModifier>
 	</Entry>
 	<Entry>

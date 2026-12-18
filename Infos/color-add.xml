@@ -1,15 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Root>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM</zType><zName>Israel Kingdom</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#2E5D8A</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_TEXT</zType><zName>Israel Kingdom Text</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#F5E8C8</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_01</zType><zName>Leviim</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#D4AF37</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_01_TEXT</zType><zName>Leviim Text</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#D4AF37</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_02</zType><zName>Zakainim</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#87CEEB</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_02_TEXT</zType><zName>Zakainim Text</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#87CEEB</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_03</zType><zName>Melachim</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#6A0DAD</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_03_TEXT</zType><zName>Melachim Text</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#6A0DAD</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_04</zType><zName>Shoftim</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#C0C0C0</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_04_TEXT</zType><zName>Shoftim Text</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#C0C0C0</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_NONE</zType><zName>Israel Kingdom Unfounded</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#777777</zHexValue></Entry>
-	<Entry><zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_NONE_TEXT</zType><zName>Israel Kingdom Unfounded Text</zName><ColorClass>COLORCLASS_NATIONS</ColorClass><zHexValue>#777777</zHexValue></Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM</zType>
+		<zName>Israel Kingdom</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#2E5D8A</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_TEXT</zType>
+		<zName>Israel Kingdom Text</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#F5E8C8</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_01</zType>
+		<zName>Leviim</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#D4AF37</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_01_TEXT</zType>
+		<zName>Leviim Text</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#D4AF37</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_02</zType>
+		<zName>Zakainim</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#87CEEB</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_02_TEXT</zType>
+		<zName>Zakainim Text</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#87CEEB</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_03</zType>
+		<zName>Melachim</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#6A0DAD</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_03_TEXT</zType>
+		<zName>Melachim Text</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#6A0DAD</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_04</zType>
+		<zName>Shoftim</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#C0C0C0</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_04_TEXT</zType>
+		<zName>Shoftim Text</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#C0C0C0</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_NONE</zType>
+		<zName>Israel Kingdom Unfounded</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#777777</zHexValue>
+	</Entry>
+	<Entry>
+		<zType>COLOR_NATION_ISRAEL_KINGDOM_FAMILY_NONE_TEXT</zType>
+		<zName>Israel Kingdom Unfounded Text</zName>
+		<ColorClass>COLORCLASS_NATIONS</ColorClass>
+		<zHexValue>#777777</zHexValue>
+	</Entry>
 </Root>

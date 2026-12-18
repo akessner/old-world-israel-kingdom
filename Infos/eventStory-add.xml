@@ -7,258 +7,870 @@
 		<Text>TEXT_EVENTSTORY_ISRAEL_BETHEL</Text>
 		<zBackgroundName>city approach</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_BETHEL_0</zValue><zValue>EVENTOPTION_ISRAEL_BETHEL_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_START_GAME</Trigger>
-        <bFutureEvents>1</bFutureEvents>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_BETHEL_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_BETHEL_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_CITY_FOUNDED</Trigger>
+		<iTriggerSubject>1</iTriggerSubject>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_JOSEPH</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_JOSEPH_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_JOSEPH</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_JOSEPH_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_JOSEPH</Text>
 		<zBackgroundName>Conspiracy</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_JOSEPH_0</zValue><zValue>EVENTOPTION_ISRAEL_JOSEPH_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_JACOB_TO_JOSEPH</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_TILE_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<SubjectAny>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_TILE_WHEAT</Second>
+			</Pair>
+		</SubjectAny>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_JOSEPH_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_JOSEPH_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_RESOURCE_HARVESTED</Trigger>
+		<iTriggerSubject>1</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_JACOB_TO_JOSEPH</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_EXODUS</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_EXODUS_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_EXODUS</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_EXODUS_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_EXODUS</Text>
 		<zBackgroundName>Military_Defeat</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_EXODUS_0</zValue><zValue>EVENTOPTION_ISRAEL_EXODUS_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_JOSEPH_TO_EXODUS</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_EXODUS_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_EXODUS_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_TECHNOLOGY</Trigger>
+		<TriggerData>TECH_JURISPRUDENCE</TriggerData>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_JOSEPH_TO_EXODUS</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_JUDGES</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_JUDGES_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_JUDGES</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_JUDGES_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_JUDGES</Text>
 		<zBackgroundName>Military_Defeat</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_JUDGES_0</zValue><zValue>EVENTOPTION_ISRAEL_JUDGES_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_EXODUS_TO_JUDGES</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_JUDGES_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_JUDGES_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_PRODUCTION_UNIT</Trigger>
+		<TriggerData>UNIT_BENJAMITE_SLINGER</TriggerData>
+		<iTriggerSubject>1</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_EXODUS_TO_JUDGES</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_KING</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_KING_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_KING</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_KING_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_KING</Text>
 		<zBackgroundName>Conspiracy</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_KING_0</zValue><zValue>EVENTOPTION_ISRAEL_KING_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_JUDGES_TO_KING</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_KING_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_KING_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_PLAYER_WAR_DECLARE</Trigger>
+		<iTriggerSubject>0</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_JUDGES_TO_KING</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_DAVID</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_DAVID_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_DAVID</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_DAVID_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_DAVID</Text>
 		<zBackgroundName>city approach</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_DAVID_0</zValue><zValue>EVENTOPTION_ISRAEL_DAVID_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_KING_TO_DAVID</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_DAVID_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_DAVID_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_CITY_CULTURE</Trigger>
+		<iTriggerSubject>1</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_KING_TO_DAVID</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_TEMPLE</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_TEMPLE_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_TEMPLE</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_TEMPLE_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_TEMPLE</Text>
 		<zBackgroundName>city approach</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue><zValue>SUBJECT_CITY_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<SubjectAny><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</Second></Pair><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TABERNACLE</Second></Pair></SubjectAny>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_TEMPLE_0</zValue><zValue>EVENTOPTION_ISRAEL_TEMPLE_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_DAVID_TO_TEMPLE</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<SubjectAny>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</Second>
+			</Pair>
+		</SubjectAny>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_TEMPLE_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_TEMPLE_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_IMPROVEMENT_FINISHED</Trigger>
+		<TriggerData>IMPROVEMENT_TEMPLE_JUDAISM</TriggerData>
+		<iTriggerSubject>1</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_DAVID_TO_TEMPLE</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
+	</Entry>
+	<Entry>
+		<zType>EVENTSTORY_ISRAEL_TEMPLE_TABERNACLE</zType>
+		<Name>TEXT_EVENTSTORY_ISRAEL_TEMPLE_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_TEMPLE</Text>
+		<zBackgroundName>city approach</zBackgroundName>
+		<zAuthor>Daganev</zAuthor>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<SubjectAny>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_CITY_ISRAEL_TABERNACLE</Second>
+			</Pair>
+		</SubjectAny>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_TEMPLE_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_TEMPLE_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_IMPROVEMENT_FINISHED</Trigger>
+		<TriggerData>IMPROVEMENT_ISRAEL_TABERNACLE</TriggerData>
+		<iTriggerSubject>1</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_DAVID_TO_TEMPLE</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
+	</Entry>
+	<Entry>
+		<zType>EVENTSTORY_ISRAEL_TEMPLE_HOLY_SITE</zType>
+		<Name>TEXT_EVENTSTORY_ISRAEL_TEMPLE_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_TEMPLE</Text>
+		<zBackgroundName>city approach</zBackgroundName>
+		<zAuthor>Daganev</zAuthor>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_TEMPLE_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_TEMPLE_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_IMPROVEMENT_FINISHED</Trigger>
+		<TriggerData>IMPROVEMENT_HOLY_SITE_JUDAISM</TriggerData>
+		<iTriggerSubject>1</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_DAVID_TO_TEMPLE</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_DIVISION</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_DIVISION_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_DIVISION</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_DIVISION_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_DIVISION</Text>
 		<zBackgroundName>Conspiracy</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_DIVISION_0</zValue><zValue>EVENTOPTION_ISRAEL_DIVISION_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_TEMPLE_TO_DIVISION</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_DIVISION_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_DIVISION_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_TEMPLE_TO_DIVISION</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_EXILE</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_EXILE_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_EXILE</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_EXILE_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_EXILE</Text>
 		<zBackgroundName>Funeral</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_EXILE_0</zValue><zValue>EVENTOPTION_ISRAEL_EXILE_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_DIVISION_TO_EXILE</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_EXILE_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_EXILE_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_CITY_LOST</Trigger>
+		<iTriggerSubject>0</iTriggerSubject>
+		<iTriggerExtra>1</iTriggerExtra>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_DIVISION_TO_EXILE</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_RETURN</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_RETURN_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_RETURN</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_RETURN_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_RETURN</Text>
 		<zBackgroundName>city approach</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue><zValue>SUBJECT_CITY_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<SubjectAny><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</Second></Pair><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TABERNACLE</Second></Pair></SubjectAny>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_RETURN_0</zValue><zValue>EVENTOPTION_ISRAEL_RETURN_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_EXILE_TO_RETURN</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_RETURN_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_RETURN_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_CITY_FOUNDED</Trigger>
+		<iTriggerSubject>1</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_EXILE_TO_RETURN</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_MACCABEE</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_MACCABEE_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_MACCABEE</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_MACCABEE_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_MACCABEE</Text>
 		<zBackgroundName>Military_Defeat</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue><zValue>SUBJECT_CITY_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<SubjectAny><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</Second></Pair><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TABERNACLE</Second></Pair></SubjectAny>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_MACCABEE_0</zValue><zValue>EVENTOPTION_ISRAEL_MACCABEE_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_RETURN_TO_MACCABEE</EventLinkPrereq><iEventLinkTurns>2</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<SubjectAny>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</Second>
+			</Pair>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_CITY_ISRAEL_TABERNACLE</Second>
+			</Pair>
+		</SubjectAny>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_MACCABEE_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_MACCABEE_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_PLAYER_WAR_DECLARE</Trigger>
+		<iTriggerSubject>0</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_RETURN_TO_MACCABEE</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_HEROD</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_HEROD_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_HEROD</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_HEROD_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_HEROD</Text>
 		<zBackgroundName>city approach</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue><zValue>SUBJECT_CITY_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<SubjectAny><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</Second></Pair><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TABERNACLE</Second></Pair></SubjectAny>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_HEROD_0</zValue><zValue>EVENTOPTION_ISRAEL_HEROD_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><EventLinkPrereq>EVENTLINK_ISRAEL_MACCABEE_TO_HEROD</EventLinkPrereq><iEventLinkTurns>3</iEventLinkTurns>
-		<iWeight>1</iWeight><iProb>100</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<SubjectAny>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</Second>
+			</Pair>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_CITY_ISRAEL_TABERNACLE</Second>
+			</Pair>
+		</SubjectAny>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_HEROD_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_HEROD_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_PRODUCTION_PROJECT</Trigger>
+		<TriggerData>PROJECT_WALLS</TriggerData>
+		<iTriggerSubject>1</iTriggerSubject>
+		<EventLinkPrereq>EVENTLINK_ISRAEL_MACCABEE_TO_HEROD</EventLinkPrereq>
+		<iEventLinkTurns>1</iEventLinkTurns>
+		<aiEventLinkSubjects>
+			<iValue>0</iValue>
+			<iValue>-1</iValue>
+		</aiEventLinkSubjects>
+		<iPriority>20</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_RUTH_GLEANING</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING</Text>
 		<zBackgroundName>Farm Couple</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_RUTH_GLEANING_0</zValue><zValue>EVENTOPTION_ISRAEL_RUTH_GLEANING_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_TILE_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<SubjectAny>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_TILE_WHEAT</Second>
+			</Pair>
+		</SubjectAny>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_RUTH_GLEANING_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_RUTH_GLEANING_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_RESOURCE_HARVESTED</Trigger>
+		<iTriggerSubject>1</iTriggerSubject>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_DAVID_SLING</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING</Text>
 		<zBackgroundName>Military_Defeat</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_DAVID_SLING_0</zValue><zValue>EVENTOPTION_ISRAEL_DAVID_SLING_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_UNIT_RANGED</zValue>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_DAVID_SLING_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_DAVID_SLING_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_UNIT_KILL</Trigger>
+		<iTriggerSubject>0</iTriggerSubject>
+		<iTriggerExtra>1</iTriggerExtra>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL</Text>
 		<zBackgroundName>Conspiracy</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_0</zValue><zValue>EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_PLAYER_PEACE_OFFER</Trigger>
+		<iTriggerSubject>0</iTriggerSubject>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT</Text>
 		<zBackgroundName>Conspiracy</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_0</zValue><zValue>EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_TECHNOLOGY</Trigger>
+		<TriggerData>TECH_JURISPRUDENCE</TriggerData>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_ELIJAH_WIDOW</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW</Text>
 		<zBackgroundName>Farm Couple</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_ELIJAH_WIDOW_0</zValue><zValue>EVENTOPTION_ISRAEL_ELIJAH_WIDOW_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_TILE_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<SubjectAny>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_TILE_WHEAT</Second>
+			</Pair>
+		</SubjectAny>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_ELIJAH_WIDOW_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_ELIJAH_WIDOW_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_RESOURCE_HARVESTED</Trigger>
+		<iTriggerSubject>1</iTriggerSubject>
+		<iPriority>14</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL</Text>
 		<zBackgroundName>city approach</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_0</zValue><zValue>EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_CITY_BREACHED</Trigger>
+		<iTriggerSubject>0</iTriggerSubject>
+		<iTriggerExtra>1</iTriggerExtra>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_JOSIAH_SCROLL</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL</Text>
 		<zBackgroundName>Conspiracy</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue><zValue>SUBJECT_CITY_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<SubjectAny><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TEMPLE_SOLOMON</Second></Pair><Pair><First>1</First><Second>SUBJECT_CITY_ISRAEL_TABERNACLE</Second></Pair></SubjectAny>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_JOSIAH_SCROLL_0</zValue><zValue>EVENTOPTION_ISRAEL_JOSIAH_SCROLL_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_TILE_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<SubjectAny>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_TILE_TEMPLE_JUDAISM</Second>
+			</Pair>
+			<Pair>
+				<First>1</First>
+				<Second>SUBJECT_TILE_ISRAEL_TABERNACLE</Second>
+			</Pair>
+		</SubjectAny>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_JOSIAH_SCROLL_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_JOSIAH_SCROLL_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_IMPROVEMENT_REPAIRED</Trigger>
+		<iTriggerSubject>0</iTriggerSubject>
+		<iTriggerExtra>1</iTriggerExtra>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_ESTHER_PLEA</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA</Text>
 		<zBackgroundName>Conspiracy</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_ESTHER_PLEA_0</zValue><zValue>EVENTOPTION_ISRAEL_ESTHER_PLEA_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_ESTHER_PLEA_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_ESTHER_PLEA_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_PLAYER_DIPLOMACY_OFFER</Trigger>
+		<iTriggerSubject>0</iTriggerSubject>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_DANIEL_DREAM</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM</Text>
 		<zBackgroundName>Conspiracy</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_DANIEL_DREAM_0</zValue><zValue>EVENTOPTION_ISRAEL_DANIEL_DREAM_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_DANIEL_DREAM_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_DANIEL_DREAM_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_TECHNOLOGY</Trigger>
+		<TriggerData>TECH_SCHOLARSHIP</TriggerData>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_NEHEMIAH_WALL</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL</Text>
 		<zBackgroundName>city approach</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue><zValue>SUBJECT_CITY_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<SubjectNotExtras><Pair><First>1</First><Second>SUBJECT_CITY_WALLS</Second></Pair></SubjectNotExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_NEHEMIAH_WALL_0</zValue><zValue>EVENTOPTION_ISRAEL_NEHEMIAH_WALL_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_NEHEMIAH_WALL_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_NEHEMIAH_WALL_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_CITY_ATTACKED</Trigger>
+		<iTriggerSubject>1</iTriggerSubject>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS</Text>
 		<zBackgroundName>Harbor_Market</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_0</zValue><zValue>EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_PRODUCTION_SPECIALIST</Trigger>
+		<TriggerData>SPECIALIST_SCRIBE_1</TriggerData>
+		<iTriggerSubject>1</iTriggerSubject>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 	<Entry>
 		<zType>EVENTSTORY_ISRAEL_HEROD_CAESAREA</zType>
-		<Name>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA_TITLE</Name><Text>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA</Text>
+		<Name>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA_TITLE</Name>
+		<Text>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA</Text>
 		<zBackgroundName>Harbor_Market</zBackgroundName>
 		<zAuthor>Daganev</zAuthor>
-		<aeSubjects><zValue>SUBJECT_PLAYER_US</zValue></aeSubjects>
-		<SubjectExtras><Pair><First>0</First><Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second></Pair></SubjectExtras>
-		<aeOptions><zValue>EVENTOPTION_ISRAEL_HEROD_CAESAREA_0</zValue><zValue>EVENTOPTION_ISRAEL_HEROD_CAESAREA_1</zValue></aeOptions>
-		<Trigger>EVENTTRIGGER_NEW_TURN</Trigger><iMinTurns>5</iMinTurns><iWeight>1</iWeight><iProb>10</iProb><iRepeatTurns>-1</iRepeatTurns>
+		<aeSubjects>
+			<zValue>SUBJECT_PLAYER_US</zValue>
+			<zValue>SUBJECT_CITY_US</zValue>
+		</aeSubjects>
+		<SubjectExtras>
+			<Pair>
+				<First>0</First>
+				<Second>SUBJECT_PLAYER_ISRAEL_KINGDOM</Second>
+			</Pair>
+		</SubjectExtras>
+		<aeOptions>
+			<zValue>EVENTOPTION_ISRAEL_HEROD_CAESAREA_0</zValue>
+			<zValue>EVENTOPTION_ISRAEL_HEROD_CAESAREA_1</zValue>
+		</aeOptions>
+		<Trigger>EVENTTRIGGER_IMPROVEMENT_FINISHED</Trigger>
+		<TriggerData>IMPROVEMENT_HARBOR</TriggerData>
+		<iTriggerSubject>1</iTriggerSubject>
+		<iPriority>16</iPriority>
+		<iWeight>1</iWeight>
+		<iProb>100</iProb>
+		<iRepeatTurns>-1</iRepeatTurns>
+		<bIgnoreTriggerProb>1</bIgnoreTriggerProb>
 	</Entry>
 </Root>

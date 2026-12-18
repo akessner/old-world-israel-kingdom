@@ -1,150 +1,884 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Root>
-	<Entry><zType>TEXT_NATION_ISRAEL_KINGDOM</zType><en-US>Israel~Israelite~an Israelite~Israelites</en-US></Entry>
-	<Entry><zType>TEXT_NATION_ISRAEL_KINGDOM_F</zType><en-US>Israel~Israelite~an Israelite~Israelites</en-US></Entry>
-	<Entry><zType>TEXT_NATION_ISRAEL_KINGDOM_STORY</zType><en-US>From Jacob and his twelve sons to the kings of Israel and Judah, the Hasmonean reformers, and Herod's royal house, Israel's story is one of covenant, law, learning, and survival. This is a continuous House of Israel rather than a fixed restoration script: reform its laws, preserve its traditions, strengthen its cities, and defend a small land between great powers.</en-US></Entry>
-	<Entry><zType>TEXT_FAMILY_ISRAEL_LEVIIM</zType><en-US>Leviim~Leviim~Leviim</en-US></Entry>
-	<Entry><zType>TEXT_FAMILY_ISRAEL_ZAKAINIM</zType><en-US>Zakainim~Zakainim~Zakainim</en-US></Entry>
-	<Entry><zType>TEXT_FAMILY_ISRAEL_MELACHIM</zType><en-US>Melachim~Melachim~Melachim</en-US></Entry>
-	<Entry><zType>TEXT_FAMILY_ISRAEL_SHOFTIM</zType><en-US>Shoftim~Shoftim~Shoftim</en-US></Entry>
-	<Entry><zType>TEXT_DYNASTY_ISRAELITE</zType><en-US>Israelite</en-US></Entry>
-	<Entry><zType>TEXT_DYNASTY_ISRAELITE_STORY</zType><en-US>I am Jacob, son of Isaac. 
+	<Entry>
+		<zType>TEXT_NATION_ISRAEL_KINGDOM</zType>
+		<en-US>Israel~Israelite~an Israelite~Israelites</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NATION_ISRAEL_KINGDOM_F</zType>
+		<en-US>Israel~Israelite~an Israelite~Israelites</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NATION_ISRAEL_KINGDOM_STORY</zType>
+		<en-US>From Jacob and his twelve sons to the kings of Israel and Judah, the Hasmonean reformers, and Herod's royal house, Israel's story is one of covenant, law, learning, and survival. This is a continuous House of Israel rather than a fixed restoration script: reform its laws, preserve its traditions, strengthen its cities, and defend a small land between great powers.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_FAMILY_ISRAEL_LEVIIM</zType>
+		<en-US>Leviim~Leviim~Leviim</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_FAMILY_ISRAEL_ZAKAINIM</zType>
+		<en-US>Zakainim~Zakainim~Zakainim</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_FAMILY_ISRAEL_MELACHIM</zType>
+		<en-US>Melachim~Melachim~Melachim</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_FAMILY_ISRAEL_SHOFTIM</zType>
+		<en-US>Shoftim~Shoftim~Shoftim</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_DYNASTY_ISRAELITE</zType>
+		<en-US>Israelite</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_DYNASTY_ISRAELITE_STORY</zType>
+		<en-US>I am Jacob, son of Isaac. 
 	I was born into the house of Isaac, but my life was shaped by exile, labor, and return. I crossed the wilderness with little more than a promise, served Laban for the sake of Rachel and Leah, and wrestled through the night until I was given the name Israel. 
     
 	Rachel and Leah stand beside me as the mothers of a growing house. Joseph, Judah, Benjamin, and Levi are among the sons who will carry our covenant forward, while the other tribes will join them in time. Their talents and rivalries will test the bonds of our family, but together they may become the foundation of a people and a kingdom. 
     
-	I will lead this household through hardship, protect the covenant entrusted to our fathers, and seek wisdom wherever it can be found. May our descendants carry Israel from wandering to settled cities, uphold justice among the tribes, and keep faith through every generation.</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_BATSHEVA</zType><en-US>Batsheva</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_JACOB</zType><en-US>Jacob</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_MOSES</zType><en-US>Moses</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JOSHUA</zType><en-US>Joshua</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_DAVID</zType><en-US>David</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_SOLOMON</zType><en-US>Solomon</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_HEZEKIAH</zType><en-US>Hezekiah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JOSIAH</zType><en-US>Josiah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JUDAS</zType><en-US>Judas Maccabeus</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_SIMON</zType><en-US>Simon Thassi</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_HYRCANUS</zType><en-US>John Hyrcanus</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_HEROD</zType><en-US>Herod</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_MIRIAM</zType><en-US>Miriam</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_HANNAH</zType><en-US>Hannah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_DEBORAH</zType><en-US>Deborah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_RACHEL</zType><en-US>Rachel</en-US></Entry>
-	<Entry><zType>TEXT_CITYNAME_ISRAEL_JERUSALEM</zType><en-US>Jerusalem</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_HEBRON</zType><en-US>Hebron</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_BEERSHEBA</zType><en-US>Beersheba</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_SHECHEM</zType><en-US>Shechem</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_SHILOH</zType><en-US>Shiloh</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_LACHISH</zType><en-US>Lachish</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_MODIIN</zType><en-US>Modi'in</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_CAESAREA</zType><en-US>Caesarea</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_JERICHO</zType><en-US>Jericho</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_JOPPA</zType><en-US>Joppa</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_GAZA</zType><en-US>Gaza</en-US></Entry><Entry><zType>TEXT_CITYNAME_ISRAEL_TIBERIAS</zType><en-US>Tiberias</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_REUBEN</zType><en-US>Reuben</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_SIMEON</zType><en-US>Simeon</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_LEVI</zType><en-US>Levi</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JUDAH</zType><en-US>Judah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_DAN</zType><en-US>Dan</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_NAPHTALI</zType><en-US>Naphtali</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_GAD</zType><en-US>Gad</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ASHER</zType><en-US>Asher</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ISSACHAR</zType><en-US>Issachar</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ZEBULUN</zType><en-US>Zebulun</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JOSEPH</zType><en-US>Joseph</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_BENJAMIN</zType><en-US>Benjamin</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_AARON</zType><en-US>Aaron</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_OTHNIEL</zType><en-US>Othniel</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_EHUD</zType><en-US>Ehud</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_GIDEON</zType><en-US>Gideon</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JEPHTHAH</zType><en-US>Jephthah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_SAMSON</zType><en-US>Samson</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ELI</zType><en-US>Eli</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_SAMUEL</zType><en-US>Samuel</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_SAUL</zType><en-US>Saul</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JONATHAN</zType><en-US>Jonathan</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_REHOBOAM</zType><en-US>Rehoboam</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JEROBOAM</zType><en-US>Jeroboam</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_OMRI</zType><en-US>Omri</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_AHAB</zType><en-US>Ahab</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JEHU</zType><en-US>Jehu</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JEROBOAM_II</zType><en-US>Jeroboam II</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ASA</zType><en-US>Asa</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JEHOSHAPHAT</zType><en-US>Jehoshaphat</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_UZZIAH</zType><en-US>Uzziah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_MANASSEH</zType><en-US>Manasseh</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_MATTATHIAS</zType><en-US>Mattathias</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ELEAZAR</zType><en-US>Eleazar</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JONATHAN_APPHUS</zType><en-US>Jonathan Apphus</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ARISTOBULUS</zType><en-US>Aristobulus</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ALEXANDER_JANNAEUS</zType><en-US>Alexander Jannaeus</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_HEROD_ANTIPAS</zType><en-US>Herod Antipas</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_HEROD_ARCHELAUS</zType><en-US>Herod Archelaus</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_AGRIPPA</zType><en-US>Agrippa</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_SARAH</zType><en-US>Sarah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_REBEKAH</zType><en-US>Rebekah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_LEAH</zType><en-US>Leah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_HULDAH</zType><en-US>Huldah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_JEZEBEL</zType><en-US>Jezebel</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ATHALIAH</zType><en-US>Athaliah</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_SALOME_ALEXANDRA</zType><en-US>Salome Alexandra</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_MARIAMNE</zType><en-US>Mariamne</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_BERENICE</zType><en-US>Berenice</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_DRUSILLA</zType><en-US>Drusilla</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ABIGAIL</zType><en-US>Abigail</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_BATHSHEBA</zType><en-US>Bathsheba</en-US></Entry><Entry><zType>TEXT_NAME_ISRAEL_ESTHER</zType><en-US>Esther</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_EL_SHADAI</zType><en-US>Shrine to El Shadai</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_EL_SHADAI_HINT</zType><en-US>A holy sanctuary to the One Who Provides Enough. Provides +10 Growth and grants the Healer effect.</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_EL_SHADAI_DESCRIPTION</zType><en-US>Provides +10 Growth. Grants the Healer effect.</en-US></Entry>
-	<Entry><zType>TEXT_EFFECTCITY_ISRAEL_EL_SHADAI</zType><en-US>Shrine to El Shadai</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_HASHEM</zType><en-US>Shrine to Hashem</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_HASHEM_HINT</zType><en-US>A sanctuary devoted to the One whose name is spoken with reverence. Provides +20 Culture.</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_HASHEM_DESCRIPTION</zType><en-US>Provides +20 Culture.</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_ADONAI_TZFAOT</zType><en-US>Shrine to Adonai Tzfaot</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_ADONAI_TZFAOT_HINT</zType><en-US>A sanctuary honoring the Lord of Hosts. Provides +200 Money.</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_ADONAI_TZFAOT_DESCRIPTION</zType><en-US>Provides +200 Money.</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_EL_ELYON</zType><en-US>Shrine to El Elyon</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_EL_ELYON_HINT</zType><en-US>A sanctuary devoted to the Most High. Provides +10 Science.</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_SHRINE_EL_ELYON_DESCRIPTION</zType><en-US>Provides +10 Science.</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_ISRAEL_TABERNACLE</zType><en-US>The Tabernacle</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_ISRAEL_TABERNACLE_HINT</zType><en-US>A portable sanctuary made permanent as a national wonder. Provides +40 Culture and +200 Money, and spreads Judaism.</en-US></Entry>
-	<Entry><zType>TEXT_IMPROVEMENT_ISRAEL_TABERNACLE_DESCRIPTION</zType><en-US>Provides +40 Culture and +200 Money. Spreads Judaism.</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_ZIPPORAH</zType><en-US>Zipporah</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_TAMAR</zType><en-US>Tamar</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_DINAH</zType><en-US>Dinah</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_MICHAL</zType><en-US>Michal</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_RIZPAH</zType><en-US>Rizpah</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_MAACAH</zType><en-US>Maacah</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_TIRZAH</zType><en-US>Tirzah</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_JUDITH</zType><en-US>Judith</en-US></Entry>
-	<Entry><zType>TEXT_NAME_ISRAEL_HERODIAS</zType><en-US>Herodias</en-US></Entry>
-	<Entry><zType>TEXT_UNIT_BENJAMITE_SLINGER</zType><en-US>Benjamite Slinger~a Benjamite Slinger~Benjamite Slingers</en-US></Entry>
-	<Entry><zType>TEXT_UNIT_ISRAEL_SLINGER</zType><en-US>Israelite Slinger~an Israelite Slinger~Israelite Slingers</en-US></Entry>
-	<Entry><zType>TEXT_UNIT_MACCABEES</zType><en-US>Maccabee~a Maccabee~Maccabees</en-US></Entry>
-	<Entry><zType>TEXT_EFFECTUNIT_MACCABEE_FLANKING</zType><en-US>Maccabee Tactics</en-US></Entry>
-	<Entry><zType>TEXT_EFFECTUNIT_MACCABEE_FLANKING_F</zType><en-US>Maccabee Tactics</en-US></Entry>
-	<Entry><zType>TEXT_UNITTRAIT_ISRAELITE_DEFENDER</zType><en-US>Israelite Defender</en-US></Entry>
-	<Entry><zType>TEXT_EFFECTUNIT_ISRAELITE_DEFENSE</zType><en-US>Israelite Defense</en-US></Entry>
-	<Entry><zType>TEXT_EFFECTUNIT_ISRAELITE_DEFENSE_F</zType><en-US>Israelite Defense</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_BETHEL_TITLE</zType><en-US>The Dream at Bethel</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_BETHEL</zType><en-US>Beneath an open desert sky, a ladder of light bridges earth and heaven in a waking dream. From a single tented household, a promise takes root: that a wandering line will strike deep into this soil and endure. Which anchor holds a young people truer—binding obligations carved into law, or the shared story carried in every hearth?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSEPH_TITLE</zType><en-US>A Household Reunited</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSEPH</zType><en-US>Famine drives hungry brothers to a foreign palace, only to stand before the kinsman they once cast away. Now seated near the throne, he holds the keys to the granaries—and the power to heal an old wound or answer betrayal in kind. Should we invest in counsel and foresight, or fill the storehouses against lean years ahead?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXODUS_TITLE</zType><en-US>The Journey from Bondage</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXODUS</zType><en-US>Salt wind, desert dust, and thunder on a smoking peak mark the turning from servitude to covenant. Freedom brings weightier duties: to guard the vulnerable, keep faith under strain, and live by a hard-won code. Do we pass down the law through teaching, or temper our strength to keep what we have won?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JUDGES_TITLE</zType><en-US>In the Days of the Judges</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JUDGES</zType><en-US>No crowned king sits on a throne, yet danger keeps testing the hill country. A prophetess calls scattered clans to muster, while a lean band outmaneuvers a heavier host in narrow passes. How do we answer the next alarm—by rallying elders in shared council, or keeping blades honed for sudden raids?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_KING_TITLE</zType><en-US>A King for Israel</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_KING</zType><en-US>Elders clamor for a sovereign who can march at the front and speak for all tribes before rival powers. A stern warning echoes against unchecked thrones, yet unity calls for a single standard. Should we tether the crown to law and counsel, or raise a household guard to command the field?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID_TITLE</zType><en-US>Hamakom, Seat of the Kingdom</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID</zType><en-US>High on a ridge between highlands and lowlands, a stronghold becomes the beating heart of a realm. Roads converge, walls rise, and rival clans begin to see a common capital instead of separate hills. Do we bind the kingdom through royal decrees, or draw merchants and master-builders to make the center thrive?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_TEMPLE_TITLE</zType><en-US>A House for the Name</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_TEMPLE</zType><en-US>Lebanese cedar and dressed limestone turn ambition into a sanctuary of bronze, gold, and stone. Pilgrims cross borders to gather in its courts, turning devotion into a civic magnet. Where should our efforts go—into enduring craft and scholarship, or into the trade routes that keep great works supplied?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DIVISION_TITLE</zType><en-US>A City's Tax Grievance</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DIVISION</zType><en-US>Delegates from a restive city lay a blunt ultimatum before the court: ease the burden of tribute, or watch loyalty fracture. Left to fester, one city's defiance could split the realm in two. How do we answer before sparks catch dry timber?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXILE_TITLE</zType><en-US>Far from Home</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_EXILE</zType><en-US>Imperial conquest scatters households along riverbanks far from familiar hills and shrines. Without city gates or temple courts, songs, prayers, and rulings become portable sanctuaries. Should we gather and safeguard our teachings, or knit dispersed families into tight-knit civic communities?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RETURN_TITLE</zType><en-US>Return and Restoration</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RETURN</zType><en-US>Returnees pick through charred stones and overgrown fields, determined to raise altars and neighborhoods anew. Neighboring governors watch closely while every returned family brings fresh hands—and fresh needs. Do we revive ancient rites first, or rebuild livelihoods through trade and enterprise?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_MACCABEE_TITLE</zType><en-US>Revolt and Rededication</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_MACCABEE</zType><en-US>Defiance ignites in the hills as a priestly clan rejects imposed customs and cleanses a defiled sanctuary. Guerrilla grit and fierce debate over heritage collide at a crossroads of survival. Should we honor the warriors who fought for our independence, or anchor the future in public law and schools?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD_TITLE</zType><en-US>A Monumental Temple</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD</zType><en-US>Colossal retaining walls and gleaming colonnades remake the skyline on a scale that stuns travelers from across the sea. Marble and gold shine brightly, even as Rome casts a long shadow over every stone. Do we turn this grandeur toward lasting prosperity, or cherish the learning that outlives every dynasty?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_BETHEL_0</zType><en-US>Codify the covenant into public law.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_BETHEL_1</zType><en-US>Carry the dream forward in living memory.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSEPH_0</zType><en-US>Back wise counsel and royal scribes.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSEPH_1</zType><en-US>Stockpile grain and expand household reserves.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXODUS_0</zType><en-US>Make the law a living inheritance for all.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXODUS_1</zType><en-US>Drill our people to defend their liberty.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JUDGES_0</zType><en-US>Summon the elders in common council.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JUDGES_1</zType><en-US>Hold a strike force ready for sudden danger.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_KING_0</zType><en-US>Subordinate the crown to law and council.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_KING_1</zType><en-US>Raise a sworn royal guard for the realm.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_0</zType><en-US>Centralize command through royal decrees.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_1</zType><en-US>Invite merchants and builders to enrich the capital.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_TEMPLE_0</zType><en-US>Patronize scholars, artisans, and master builders.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_TEMPLE_1</zType><en-US>Secure long-range timber and stone supply lines.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DIVISION_0</zType><en-US>Cut the tribute and win back eager loyalty.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DIVISION_1</zType><en-US>Strike a fair compromise to keep the city in the fold.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXILE_0</zType><en-US>Preserve songs, rulings, and scripture in exile.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_EXILE_1</zType><en-US>Organize self-reliant civic councils abroad.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RETURN_0</zType><en-US>Rekindle public worship and ancestral rites.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RETURN_1</zType><en-US>Revive trade, crafts, and household livelihoods.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_MACCABEE_0</zType><en-US>Honor the fighters who broke the yoke.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_MACCABEE_1</zType><en-US>Anchor the realm in law, liturgy, and study.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_0</zType><en-US>Channel the building boom into civic wealth.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_1</zType><en-US>Invest in the schools and teachings that outlast kings.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING_TITLE</zType><en-US>Grain for the Stranger</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING</zType><en-US>At harvest time, a lone newcomer from Moab follows behind the reapers, gathering what the field spares. An openhanded landowner sees more than charity in her grit—a chance to weave a new family into the community. Should we widen aid for those in need, or lift up her loyalty as a public example?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING_TITLE</zType><en-US>The Shepherd and the Giant</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING</zType><en-US>Facing a towering champion across the valley, a young shepherd casts aside heavy bronze armor for a smooth stone and a sling. Speed, poise, and steady aim turn overwhelming size into a sudden opening. Do we drill light skirmishers and scouts, or let minstrels immortalize the feat?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL_TITLE</zType><en-US>Counsel Before Conflict</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL</zType><en-US>A churlish refusal has set armed men riding hard for revenge, until an envoy meets them on the road with bread, wine, and calm reason. Sharp words and timely generosity turn a blood feud aside before a single sword is drawn. Should we build a corps of skilled envoys, or buy peace with a generous settlement?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT_TITLE</zType><en-US>A Difficult Judgment</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT</zType><en-US>Two mothers stand before the seat of judgment with no witnesses, each claiming the living infant at her side. A razor-sharp test exposes which woman is willing to surrender her claim rather than see the child harmed. Should we train discerning magistrates, or hold the ruling up as a model of royal justice?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW_TITLE</zType><en-US>The Widow's Last Meal</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW</zType><en-US>With rain withheld and jars nearly empty, a widow at Zarephath has barely enough flour and oil for one last hearth-cake when a prophet asks for food. Sharing from almost nothing becomes the pivot on which survival turns. Do we organize relief for households in scarcity, or support teachers who keep the story alive?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL_TITLE</zType><en-US>Water Beneath the City</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL</zType><en-US>As an empire's shadow lengthens over the frontier, pickaxes ring inside solid rock to draw a spring safely within city walls. Hidden water can keep a besieged town breathing long after outside wells are lost. Should we harden our garrison for a long siege, or fund civil engineering to secure water?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL_TITLE</zType><en-US>The Scroll in the Temple</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL</zType><en-US>Repairs inside the sanctuary unearth a forgotten scroll of covenant law, shaking the court to its core. Hearing its charges, the ruler calls the realm to account and renews old commitments. Should we enforce sweeping legal reforms across the land, or endow academies of scribes and scholars?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA_TITLE</zType><en-US>A Plea Before the Persian King</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA</zType><en-US>Stepping unbidden toward a glittering throne carries the threat of sudden death, yet silence leaves a whole people exposed to ruin. Careful timing and quiet courage turn palace intrigue into a lifeline. Should we mark the deliverance with lively public feasts, or send gifts to bind distant communities together?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM_TITLE</zType><en-US>A Dream at a Foreign Court</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM</zType><en-US>At a glittering foreign court where a ruler's ominous dream unsettles every wise man, a Judean scholar asks for a brief reprieve and prays with close companions. Insight earned in quiet resolve unlocks a riddle that could make or break a career. Should we back scholars and interpreters, or guard the core teachings of the exiles?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL_TITLE</zType><en-US>Building City Walls</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL</zType><en-US>Masons lay stone with one hand and keep a weapon within reach with the other as jeering neighbors watch for weakness. Shared peril turns ragged work crews into a disciplined front line. Should we post armed guards to protect builders, or commit stone and labor to push the wall forward?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS_TITLE</zType><en-US>The Law in Greek</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS</zType><en-US>In bustling Alexandria, scholars weigh Greek phrases beside ancient Hebrew lines to open ancestral law to readers across the Mediterranean. Translation bridges worlds while sparking lively debate over nuance and fidelity. Should we fund translators and teachers, or honor the custodians of the original texts?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA_TITLE</zType><en-US>A Harbor at Caesarea</en-US></Entry>
-	<Entry><zType>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA</zType><en-US>Sunk breakwaters and sweeping quays carve a deep-water port out of a windswept coast, welcoming ships that once bypassed the shore. Wealth and foreign sail arrive together at the water's edge. Do we open our markets wide to merchants, or train specialized crews for harbor and coastal works?</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RUTH_GLEANING_0</zType><en-US>Expand support and gleaning rights for the needy.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_RUTH_GLEANING_1</zType><en-US>Honor the newcomer's loyalty in public memory.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_SLING_0</zType><en-US>Train agile slingers and light scouts.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DAVID_SLING_1</zType><en-US>Commission ballads of the shepherd's boldness.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_0</zType><en-US>Build a seasoned corps of envoys and peacemakers.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_1</zType><en-US>Offer a generous settlement to avert bloodshed.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_0</zType><en-US>Train sharp, impartial judges across the realm.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_1</zType><en-US>Proclaim the verdict as a benchmark of justice.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ELIJAH_WIDOW_0</zType><en-US>Distribute grain and oil to struggling households.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ELIJAH_WIDOW_1</zType><en-US>Support the storytellers and keepers of tradition.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_0</zType><en-US>Drill the garrison for a grueling siege.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_1</zType><en-US>Fund public works to secure the water supply.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSIAH_SCROLL_0</zType><en-US>Enforce renewed covenant laws across the realm.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_JOSIAH_SCROLL_1</zType><en-US>Endow scribal schools to copy and teach the text.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ESTHER_PLEA_0</zType><en-US>Celebrate the deliverance with joyful public feasts.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ESTHER_PLEA_1</zType><en-US>Send gifts and aid to far-flung communities.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DANIEL_DREAM_0</zType><en-US>Back scholars, dream-interpreters, and advisors.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_DANIEL_DREAM_1</zType><en-US>Safeguard the foundational teachings of the exiles.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_NEHEMIAH_WALL_0</zType><en-US>Assign armed guards to watch over the builders.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_NEHEMIAH_WALL_1</zType><en-US>Commit stone and labor to push the walls higher.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_0</zType><en-US>Fund translators, scholars, and cross-cultural study.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_1</zType><en-US>Honor the guardians of the original scrolls.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_CAESAREA_0</zType><en-US>Open the quays and markets to foreign merchants.</en-US></Entry>
-	<Entry><zType>TEXT_EVENTOPTION_ISRAEL_HEROD_CAESAREA_1</zType><en-US>Train harbor engineers, crews, and coast guards.</en-US></Entry>
+	I will lead this household through hardship, protect the covenant entrusted to our fathers, and seek wisdom wherever it can be found. May our descendants carry Israel from wandering to settled cities, uphold justice among the tribes, and keep faith through every generation.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_BATSHEVA</zType>
+		<en-US>Batsheva</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JACOB</zType>
+		<en-US>Jacob</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_MOSES</zType>
+		<en-US>Moses</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JOSHUA</zType>
+		<en-US>Joshua</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_DAVID</zType>
+		<en-US>David</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_SOLOMON</zType>
+		<en-US>Solomon</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_HEZEKIAH</zType>
+		<en-US>Hezekiah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JOSIAH</zType>
+		<en-US>Josiah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JUDAS</zType>
+		<en-US>Judas Maccabeus</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_SIMON</zType>
+		<en-US>Simon Thassi</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_HYRCANUS</zType>
+		<en-US>John Hyrcanus</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_HEROD</zType>
+		<en-US>Herod</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_MIRIAM</zType>
+		<en-US>Miriam</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_HANNAH</zType>
+		<en-US>Hannah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_DEBORAH</zType>
+		<en-US>Deborah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_RACHEL</zType>
+		<en-US>Rachel</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_JERUSALEM</zType>
+		<en-US>Jerusalem</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_HEBRON</zType>
+		<en-US>Hebron</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_BEERSHEBA</zType>
+		<en-US>Beersheba</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_SHECHEM</zType>
+		<en-US>Shechem</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_SHILOH</zType>
+		<en-US>Shiloh</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_LACHISH</zType>
+		<en-US>Lachish</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_MODIIN</zType>
+		<en-US>Modi'in</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_CAESAREA</zType>
+		<en-US>Caesarea</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_JERICHO</zType>
+		<en-US>Jericho</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_JOPPA</zType>
+		<en-US>Joppa</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_GAZA</zType>
+		<en-US>Gaza</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_CITYNAME_ISRAEL_TIBERIAS</zType>
+		<en-US>Tiberias</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_REUBEN</zType>
+		<en-US>Reuben</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_SIMEON</zType>
+		<en-US>Simeon</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_LEVI</zType>
+		<en-US>Levi</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JUDAH</zType>
+		<en-US>Judah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_DAN</zType>
+		<en-US>Dan</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_NAPHTALI</zType>
+		<en-US>Naphtali</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_GAD</zType>
+		<en-US>Gad</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ASHER</zType>
+		<en-US>Asher</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ISSACHAR</zType>
+		<en-US>Issachar</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ZEBULUN</zType>
+		<en-US>Zebulun</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JOSEPH</zType>
+		<en-US>Joseph</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_BENJAMIN</zType>
+		<en-US>Benjamin</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_AARON</zType>
+		<en-US>Aaron</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_OTHNIEL</zType>
+		<en-US>Othniel</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_EHUD</zType>
+		<en-US>Ehud</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_GIDEON</zType>
+		<en-US>Gideon</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JEPHTHAH</zType>
+		<en-US>Jephthah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_SAMSON</zType>
+		<en-US>Samson</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ELI</zType>
+		<en-US>Eli</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_SAMUEL</zType>
+		<en-US>Samuel</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_SAUL</zType>
+		<en-US>Saul</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JONATHAN</zType>
+		<en-US>Jonathan</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_REHOBOAM</zType>
+		<en-US>Rehoboam</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JEROBOAM</zType>
+		<en-US>Jeroboam</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_OMRI</zType>
+		<en-US>Omri</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_AHAB</zType>
+		<en-US>Ahab</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JEHU</zType>
+		<en-US>Jehu</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JEROBOAM_II</zType>
+		<en-US>Jeroboam II</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ASA</zType>
+		<en-US>Asa</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JEHOSHAPHAT</zType>
+		<en-US>Jehoshaphat</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_UZZIAH</zType>
+		<en-US>Uzziah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_MANASSEH</zType>
+		<en-US>Manasseh</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_MATTATHIAS</zType>
+		<en-US>Mattathias</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ELEAZAR</zType>
+		<en-US>Eleazar</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JONATHAN_APPHUS</zType>
+		<en-US>Jonathan Apphus</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ARISTOBULUS</zType>
+		<en-US>Aristobulus</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ALEXANDER_JANNAEUS</zType>
+		<en-US>Alexander Jannaeus</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_HEROD_ANTIPAS</zType>
+		<en-US>Herod Antipas</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_HEROD_ARCHELAUS</zType>
+		<en-US>Herod Archelaus</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_AGRIPPA</zType>
+		<en-US>Agrippa</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_SARAH</zType>
+		<en-US>Sarah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_REBEKAH</zType>
+		<en-US>Rebekah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_LEAH</zType>
+		<en-US>Leah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_HULDAH</zType>
+		<en-US>Huldah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JEZEBEL</zType>
+		<en-US>Jezebel</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ATHALIAH</zType>
+		<en-US>Athaliah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_SALOME_ALEXANDRA</zType>
+		<en-US>Salome Alexandra</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_MARIAMNE</zType>
+		<en-US>Mariamne</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_BERENICE</zType>
+		<en-US>Berenice</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_DRUSILLA</zType>
+		<en-US>Drusilla</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ABIGAIL</zType>
+		<en-US>Abigail</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_BATHSHEBA</zType>
+		<en-US>Bathsheba</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ESTHER</zType>
+		<en-US>Esther</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_EL_SHADAI</zType>
+		<en-US>Shrine to El Shadai</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_EL_SHADAI_HINT</zType>
+		<en-US>A holy sanctuary to the One Who Provides Enough. Provides +10 Growth and grants the Healer effect.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_EL_SHADAI_DESCRIPTION</zType>
+		<en-US>Provides +10 Growth. Grants the Healer effect.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EFFECTCITY_ISRAEL_EL_SHADAI</zType>
+		<en-US>Shrine to El Shadai</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_HASHEM</zType>
+		<en-US>Shrine to Hashem</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_HASHEM_HINT</zType>
+		<en-US>A sanctuary devoted to the One whose name is spoken with reverence. Provides +20 Culture.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_HASHEM_DESCRIPTION</zType>
+		<en-US>Provides +20 Culture.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_ADONAI_TZFAOT</zType>
+		<en-US>Shrine to Adonai Tzfaot</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_ADONAI_TZFAOT_HINT</zType>
+		<en-US>A sanctuary honoring the Lord of Hosts. Provides +200 Money.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_ADONAI_TZFAOT_DESCRIPTION</zType>
+		<en-US>Provides +200 Money.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_EL_ELYON</zType>
+		<en-US>Shrine to El Elyon</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_EL_ELYON_HINT</zType>
+		<en-US>A sanctuary devoted to the Most High. Provides +10 Science.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_SHRINE_EL_ELYON_DESCRIPTION</zType>
+		<en-US>Provides +10 Science.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_ISRAEL_TABERNACLE</zType>
+		<en-US>The Tabernacle</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_ISRAEL_TABERNACLE_HINT</zType>
+		<en-US>A portable sanctuary made permanent as a national wonder. Provides +40 Culture and +200 Money, and spreads Judaism.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_IMPROVEMENT_ISRAEL_TABERNACLE_DESCRIPTION</zType>
+		<en-US>Provides +40 Culture and +200 Money. Spreads Judaism.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_ZIPPORAH</zType>
+		<en-US>Zipporah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_TAMAR</zType>
+		<en-US>Tamar</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_DINAH</zType>
+		<en-US>Dinah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_MICHAL</zType>
+		<en-US>Michal</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_RIZPAH</zType>
+		<en-US>Rizpah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_MAACAH</zType>
+		<en-US>Maacah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_TIRZAH</zType>
+		<en-US>Tirzah</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_JUDITH</zType>
+		<en-US>Judith</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_NAME_ISRAEL_HERODIAS</zType>
+		<en-US>Herodias</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_UNIT_BENJAMITE_SLINGER</zType>
+		<en-US>Benjamite Slinger~a Benjamite Slinger~Benjamite Slingers</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_UNIT_ISRAEL_SLINGER</zType>
+		<en-US>Israelite Slinger~an Israelite Slinger~Israelite Slingers</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_UNIT_MACCABEES</zType>
+		<en-US>Maccabee~a Maccabee~Maccabees</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EFFECTUNIT_MACCABEE_FLANKING</zType>
+		<en-US>Maccabee Tactics</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EFFECTUNIT_MACCABEE_FLANKING_F</zType>
+		<en-US>Maccabee Tactics</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_UNITTRAIT_ISRAELITE_DEFENDER</zType>
+		<en-US>Israelite Defender</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EFFECTUNIT_ISRAELITE_DEFENSE</zType>
+		<en-US>Israelite Defense</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EFFECTUNIT_ISRAELITE_DEFENSE_F</zType>
+		<en-US>Israelite Defense</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_BETHEL_TITLE</zType>
+		<en-US>The Dream at Bethel</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_BETHEL</zType>
+		<en-US>Beneath an open desert sky, a ladder of light bridges earth and heaven in a waking dream. From a single tented household, a promise takes root: that a wandering line will strike deep into this soil and endure. Which anchor holds a young people truer—binding obligations carved into law, or the shared story carried in every hearth?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_JOSEPH_TITLE</zType>
+		<en-US>A Household Reunited</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_JOSEPH</zType>
+		<en-US>Famine drives hungry brothers to a foreign palace, only to stand before the kinsman they once cast away. Now seated near the throne, he holds the keys to the granaries—and the power to heal an old wound or answer betrayal in kind. Should we invest in counsel and foresight, or fill the storehouses against lean years ahead?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_EXODUS_TITLE</zType>
+		<en-US>The Journey from Bondage</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_EXODUS</zType>
+		<en-US>Salt wind, desert dust, and thunder on a smoking peak mark the turning from servitude to covenant. Freedom brings weightier duties: to guard the vulnerable, keep faith under strain, and live by a hard-won code. Do we pass down the law through teaching, or temper our strength to keep what we have won?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_JUDGES_TITLE</zType>
+		<en-US>In the Days of the Judges</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_JUDGES</zType>
+		<en-US>No crowned king sits on a throne, yet danger keeps testing the hill country. A prophetess calls scattered clans to muster, while a lean band outmaneuvers a heavier host in narrow passes. How do we answer the next alarm—by rallying elders in shared council, or keeping blades honed for sudden raids?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_KING_TITLE</zType>
+		<en-US>A King for Israel</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_KING</zType>
+		<en-US>Elders clamor for a sovereign who can march at the front and speak for all tribes before rival powers. A stern warning echoes against unchecked thrones, yet unity calls for a single standard. Should we tether the crown to law and counsel, or raise a household guard to command the field?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_DAVID_TITLE</zType>
+		<en-US>Hamakom, Seat of the Kingdom</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_DAVID</zType>
+		<en-US>High on a ridge between highlands and lowlands, a stronghold becomes the beating heart of a realm. Roads converge, walls rise, and rival clans begin to see a common capital instead of separate hills. Do we bind the kingdom through royal decrees, or draw merchants and master-builders to make the center thrive?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_TEMPLE_TITLE</zType>
+		<en-US>A House for the Name</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_TEMPLE</zType>
+		<en-US>Lebanese cedar and dressed limestone turn ambition into a sanctuary of bronze, gold, and stone. Pilgrims cross borders to gather in its courts, turning devotion into a civic magnet. Where should our efforts go—into enduring craft and scholarship, or into the trade routes that keep great works supplied?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_DIVISION_TITLE</zType>
+		<en-US>A City's Tax Grievance</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_DIVISION</zType>
+		<en-US>Delegates from a restive city lay a blunt ultimatum before the court: ease the burden of tribute, or watch loyalty fracture. Left to fester, one city's defiance could split the realm in two. How do we answer before sparks catch dry timber?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_EXILE_TITLE</zType>
+		<en-US>Far from Home</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_EXILE</zType>
+		<en-US>Imperial conquest scatters households along riverbanks far from familiar hills and shrines. Without city gates or temple courts, songs, prayers, and rulings become portable sanctuaries. Should we gather and safeguard our teachings, or knit dispersed families into tight-knit civic communities?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_RETURN_TITLE</zType>
+		<en-US>Return and Restoration</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_RETURN</zType>
+		<en-US>Returnees pick through charred stones and overgrown fields, determined to raise altars and neighborhoods anew. Neighboring governors watch closely while every returned family brings fresh hands—and fresh needs. Do we revive ancient rites first, or rebuild livelihoods through trade and enterprise?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_MACCABEE_TITLE</zType>
+		<en-US>Revolt and Rededication</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_MACCABEE</zType>
+		<en-US>Defiance ignites in the hills as a priestly clan rejects imposed customs and cleanses a defiled sanctuary. Guerrilla grit and fierce debate over heritage collide at a crossroads of survival. Should we honor the warriors who fought for our independence, or anchor the future in public law and schools?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_HEROD_TITLE</zType>
+		<en-US>A Monumental Temple</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_HEROD</zType>
+		<en-US>Colossal retaining walls and gleaming colonnades remake the skyline on a scale that stuns travelers from across the sea. Marble and gold shine brightly, even as Rome casts a long shadow over every stone. Do we turn this grandeur toward lasting prosperity, or cherish the learning that outlives every dynasty?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_BETHEL_0</zType>
+		<en-US>Codify the covenant into public law.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_BETHEL_1</zType>
+		<en-US>Carry the dream forward in living memory.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_JOSEPH_0</zType>
+		<en-US>Back wise counsel and royal scribes.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_JOSEPH_1</zType>
+		<en-US>Stockpile grain and expand household reserves.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_EXODUS_0</zType>
+		<en-US>Make the law a living inheritance for all.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_EXODUS_1</zType>
+		<en-US>Drill our people to defend their liberty.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_JUDGES_0</zType>
+		<en-US>Summon the elders in common council.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_JUDGES_1</zType>
+		<en-US>Hold a strike force ready for sudden danger.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_KING_0</zType>
+		<en-US>Subordinate the crown to law and council.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_KING_1</zType>
+		<en-US>Raise a sworn royal guard for the realm.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_DAVID_0</zType>
+		<en-US>Centralize command through royal decrees.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_DAVID_1</zType>
+		<en-US>Invite merchants and builders to enrich the capital.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_TEMPLE_0</zType>
+		<en-US>Patronize scholars, artisans, and master builders.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_TEMPLE_1</zType>
+		<en-US>Secure long-range timber and stone supply lines.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_DIVISION_0</zType>
+		<en-US>Cut the tribute and win back eager loyalty.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_DIVISION_1</zType>
+		<en-US>Strike a fair compromise to keep the city in the fold.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_EXILE_0</zType>
+		<en-US>Preserve songs, rulings, and scripture in exile.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_EXILE_1</zType>
+		<en-US>Organize self-reliant civic councils abroad.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_RETURN_0</zType>
+		<en-US>Rekindle public worship and ancestral rites.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_RETURN_1</zType>
+		<en-US>Revive trade, crafts, and household livelihoods.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_MACCABEE_0</zType>
+		<en-US>Honor the fighters who broke the yoke.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_MACCABEE_1</zType>
+		<en-US>Anchor the realm in law, liturgy, and study.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_HEROD_0</zType>
+		<en-US>Channel the building boom into civic wealth.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_HEROD_1</zType>
+		<en-US>Invest in the schools and teachings that outlast kings.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING_TITLE</zType>
+		<en-US>Grain for the Stranger</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_RUTH_GLEANING</zType>
+		<en-US>At harvest time, a lone newcomer from Moab follows behind the reapers, gathering what the field spares. An openhanded landowner sees more than charity in her grit—a chance to weave a new family into the community. Should we widen aid for those in need, or lift up her loyalty as a public example?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING_TITLE</zType>
+		<en-US>The Shepherd and the Giant</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_DAVID_SLING</zType>
+		<en-US>Facing a towering champion across the valley, a young shepherd casts aside heavy bronze armor for a smooth stone and a sling. Speed, poise, and steady aim turn overwhelming size into a sudden opening. Do we drill light skirmishers and scouts, or let minstrels immortalize the feat?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL_TITLE</zType>
+		<en-US>Counsel Before Conflict</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_ABIGAIL_COUNSEL</zType>
+		<en-US>A churlish refusal has set armed men riding hard for revenge, until an envoy meets them on the road with bread, wine, and calm reason. Sharp words and timely generosity turn a blood feud aside before a single sword is drawn. Should we build a corps of skilled envoys, or buy peace with a generous settlement?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT_TITLE</zType>
+		<en-US>A Difficult Judgment</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_SOLOMON_JUDGMENT</zType>
+		<en-US>Two mothers stand before the seat of judgment with no witnesses, each claiming the living infant at her side. A razor-sharp test exposes which woman is willing to surrender her claim rather than see the child harmed. Should we train discerning magistrates, or hold the ruling up as a model of royal justice?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW_TITLE</zType>
+		<en-US>The Widow's Last Meal</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_ELIJAH_WIDOW</zType>
+		<en-US>With rain withheld and jars nearly empty, a widow at Zarephath has barely enough flour and oil for one last hearth-cake when a prophet asks for food. Sharing from almost nothing becomes the pivot on which survival turns. Do we organize relief for households in scarcity, or support teachers who keep the story alive?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL_TITLE</zType>
+		<en-US>Water Beneath the City</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_HEZEKIAH_TUNNEL</zType>
+		<en-US>As an empire's shadow lengthens over the frontier, pickaxes ring inside solid rock to draw a spring safely within city walls. Hidden water can keep a besieged town breathing long after outside wells are lost. Should we harden our garrison for a long siege, or fund civil engineering to secure water?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL_TITLE</zType>
+		<en-US>The Scroll in the Temple</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_JOSIAH_SCROLL</zType>
+		<en-US>Repairs inside the sanctuary unearth a forgotten scroll of covenant law, shaking the court to its core. Hearing its charges, the ruler calls the realm to account and renews old commitments. Should we enforce sweeping legal reforms across the land, or endow academies of scribes and scholars?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA_TITLE</zType>
+		<en-US>A Plea Before the Persian King</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_ESTHER_PLEA</zType>
+		<en-US>Stepping unbidden toward a glittering throne carries the threat of sudden death, yet silence leaves a whole people exposed to ruin. Careful timing and quiet courage turn palace intrigue into a lifeline. Should we mark the deliverance with lively public feasts, or send gifts to bind distant communities together?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM_TITLE</zType>
+		<en-US>A Dream at a Foreign Court</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_DANIEL_DREAM</zType>
+		<en-US>At a glittering foreign court where a ruler's ominous dream unsettles every wise man, a Judean scholar asks for a brief reprieve and prays with close companions. Insight earned in quiet resolve unlocks a riddle that could make or break a career. Should we back scholars and interpreters, or guard the core teachings of the exiles?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL_TITLE</zType>
+		<en-US>Building City Walls</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_NEHEMIAH_WALL</zType>
+		<en-US>Masons lay stone with one hand and keep a weapon within reach with the other as jeering neighbors watch for weakness. Shared peril turns ragged work crews into a disciplined front line. Should we post armed guards to protect builders, or commit stone and labor to push the wall forward?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS_TITLE</zType>
+		<en-US>The Law in Greek</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_ALEXANDRIA_TRANSLATORS</zType>
+		<en-US>In bustling Alexandria, scholars weigh Greek phrases beside ancient Hebrew lines to open ancestral law to readers across the Mediterranean. Translation bridges worlds while sparking lively debate over nuance and fidelity. Should we fund translators and teachers, or honor the custodians of the original texts?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA_TITLE</zType>
+		<en-US>A Harbor at Caesarea</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTSTORY_ISRAEL_HEROD_CAESAREA</zType>
+		<en-US>Sunk breakwaters and sweeping quays carve a deep-water port out of a windswept coast, welcoming ships that once bypassed the shore. Wealth and foreign sail arrive together at the water's edge. Do we open our markets wide to merchants, or train specialized crews for harbor and coastal works?</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_RUTH_GLEANING_0</zType>
+		<en-US>Expand support and gleaning rights for the needy.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_RUTH_GLEANING_1</zType>
+		<en-US>Honor the newcomer's loyalty in public memory.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_DAVID_SLING_0</zType>
+		<en-US>Train agile slingers and light scouts.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_DAVID_SLING_1</zType>
+		<en-US>Commission ballads of the shepherd's boldness.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_0</zType>
+		<en-US>Build a seasoned corps of envoys and peacemakers.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_ABIGAIL_COUNSEL_1</zType>
+		<en-US>Offer a generous settlement to avert bloodshed.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_0</zType>
+		<en-US>Train sharp, impartial judges across the realm.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_SOLOMON_JUDGMENT_1</zType>
+		<en-US>Proclaim the verdict as a benchmark of justice.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_ELIJAH_WIDOW_0</zType>
+		<en-US>Distribute grain and oil to struggling households.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_ELIJAH_WIDOW_1</zType>
+		<en-US>Support the storytellers and keepers of tradition.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_0</zType>
+		<en-US>Drill the garrison for a grueling siege.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_HEZEKIAH_TUNNEL_1</zType>
+		<en-US>Fund public works to secure the water supply.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_JOSIAH_SCROLL_0</zType>
+		<en-US>Enforce renewed covenant laws across the realm.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_JOSIAH_SCROLL_1</zType>
+		<en-US>Endow scribal schools to copy and teach the text.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_ESTHER_PLEA_0</zType>
+		<en-US>Celebrate the deliverance with joyful public feasts.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_ESTHER_PLEA_1</zType>
+		<en-US>Send gifts and aid to far-flung communities.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_DANIEL_DREAM_0</zType>
+		<en-US>Back scholars, dream-interpreters, and advisors.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_DANIEL_DREAM_1</zType>
+		<en-US>Safeguard the foundational teachings of the exiles.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_NEHEMIAH_WALL_0</zType>
+		<en-US>Assign armed guards to watch over the builders.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_NEHEMIAH_WALL_1</zType>
+		<en-US>Commit stone and labor to push the walls higher.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_0</zType>
+		<en-US>Fund translators, scholars, and cross-cultural study.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_ALEXANDRIA_TRANSLATORS_1</zType>
+		<en-US>Honor the guardians of the original scrolls.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_HEROD_CAESAREA_0</zType>
+		<en-US>Open the quays and markets to foreign merchants.</en-US>
+	</Entry>
+	<Entry>
+		<zType>TEXT_EVENTOPTION_ISRAEL_HEROD_CAESAREA_1</zType>
+		<en-US>Train harbor engineers, crews, and coast guards.</en-US>
+	</Entry>
 </Root>

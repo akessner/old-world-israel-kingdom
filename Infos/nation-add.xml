@@ -19,10 +19,21 @@
 		<EffectPlayer>EFFECTPLAYER_NATION_ISRAEL_KINGDOM</EffectPlayer>
 		<MapElementNames>MAP_ELEMENT_NAMES_GENERIC</MapElementNames>
 		<iFirstBuildPercent>40</iFirstBuildPercent>
-		<aiStartUnit><Pair><zIndex>UNIT_SCOUT</zIndex><iValue>1</iValue></Pair></aiStartUnit>
+		<aiStartUnit>
+			<Pair>
+				<zIndex>UNIT_SCOUT</zIndex>
+				<iValue>1</iValue>
+			</Pair>
+		</aiStartUnit>
 		<aiCityUnit>
-			<Pair><zIndex>UNIT_WORKER</zIndex><iValue>1</iValue></Pair>
-			<Pair><zIndex>UNIT_SPEARMAN</zIndex><iValue>1</iValue></Pair>
+			<Pair>
+				<zIndex>UNIT_WORKER</zIndex>
+				<iValue>1</iValue>
+			</Pair>
+			<Pair>
+				<zIndex>UNIT_SPEARMAN</zIndex>
+				<iValue>1</iValue>
+			</Pair>
 		</aiCityUnit>
 		<aeStartingTech>
 			<zValue>TECH_DIVINATION</zValue>
@@ -34,16 +45,116 @@
 			<zValue>UNIT_ARCHER</zValue>
 		</aeUnitNotValid>
 		<aeFirstNamesMale>
-			<zValue>NAME_ISRAEL_JACOB</zValue><zValue>NAME_ISRAEL_REUBEN</zValue><zValue>NAME_ISRAEL_SIMEON</zValue><zValue>NAME_ISRAEL_LEVI</zValue><zValue>NAME_ISRAEL_JUDAH</zValue><zValue>NAME_ISRAEL_DAN</zValue><zValue>NAME_ISRAEL_NAPHTALI</zValue><zValue>NAME_ISRAEL_GAD</zValue><zValue>NAME_ISRAEL_ASHER</zValue><zValue>NAME_ISRAEL_ISSACHAR</zValue><zValue>NAME_ISRAEL_ZEBULUN</zValue><zValue>NAME_ISRAEL_JOSEPH</zValue><zValue>NAME_ISRAEL_BENJAMIN</zValue><zValue>NAME_ISRAEL_MOSES</zValue><zValue>NAME_ISRAEL_AARON</zValue><zValue>NAME_ISRAEL_JOSHUA</zValue><zValue>NAME_ISRAEL_OTHNIEL</zValue><zValue>NAME_ISRAEL_EHUD</zValue><zValue>NAME_ISRAEL_GIDEON</zValue><zValue>NAME_ISRAEL_JEPHTHAH</zValue><zValue>NAME_ISRAEL_SAMSON</zValue><zValue>NAME_ISRAEL_ELI</zValue><zValue>NAME_ISRAEL_SAMUEL</zValue><zValue>NAME_ISRAEL_SAUL</zValue><zValue>NAME_ISRAEL_JONATHAN</zValue><zValue>NAME_ISRAEL_DAVID</zValue><zValue>NAME_ISRAEL_SOLOMON</zValue><zValue>NAME_ISRAEL_REHOBOAM</zValue><zValue>NAME_ISRAEL_JEROBOAM</zValue><zValue>NAME_ISRAEL_OMRI</zValue><zValue>NAME_ISRAEL_AHAB</zValue><zValue>NAME_ISRAEL_JEHU</zValue><zValue>NAME_ISRAEL_JEROBOAM_II</zValue><zValue>NAME_ISRAEL_ASA</zValue><zValue>NAME_ISRAEL_JEHOSHAPHAT</zValue><zValue>NAME_ISRAEL_UZZIAH</zValue><zValue>NAME_ISRAEL_HEZEKIAH</zValue><zValue>NAME_ISRAEL_JOSIAH</zValue><zValue>NAME_ISRAEL_MANASSEH</zValue><zValue>NAME_ISRAEL_MATTATHIAS</zValue><zValue>NAME_ISRAEL_ELEAZAR</zValue><zValue>NAME_ISRAEL_JONATHAN_APPHUS</zValue><zValue>NAME_ISRAEL_JUDAS</zValue><zValue>NAME_ISRAEL_SIMON</zValue><zValue>NAME_ISRAEL_HYRCANUS</zValue><zValue>NAME_ISRAEL_ARISTOBULUS</zValue><zValue>NAME_ISRAEL_ALEXANDER_JANNAEUS</zValue><zValue>NAME_ISRAEL_HEROD</zValue><zValue>NAME_ISRAEL_HEROD_ANTIPAS</zValue><zValue>NAME_ISRAEL_HEROD_ARCHELAUS</zValue><zValue>NAME_ISRAEL_AGRIPPA</zValue>
+			<zValue>NAME_ISRAEL_JACOB</zValue>
+			<zValue>NAME_ISRAEL_REUBEN</zValue>
+			<zValue>NAME_ISRAEL_SIMEON</zValue>
+			<zValue>NAME_ISRAEL_LEVI</zValue>
+			<zValue>NAME_ISRAEL_JUDAH</zValue>
+			<zValue>NAME_ISRAEL_DAN</zValue>
+			<zValue>NAME_ISRAEL_NAPHTALI</zValue>
+			<zValue>NAME_ISRAEL_GAD</zValue>
+			<zValue>NAME_ISRAEL_ASHER</zValue>
+			<zValue>NAME_ISRAEL_ISSACHAR</zValue>
+			<zValue>NAME_ISRAEL_ZEBULUN</zValue>
+			<zValue>NAME_ISRAEL_JOSEPH</zValue>
+			<zValue>NAME_ISRAEL_BENJAMIN</zValue>
+			<zValue>NAME_ISRAEL_MOSES</zValue>
+			<zValue>NAME_ISRAEL_AARON</zValue>
+			<zValue>NAME_ISRAEL_JOSHUA</zValue>
+			<zValue>NAME_ISRAEL_OTHNIEL</zValue>
+			<zValue>NAME_ISRAEL_EHUD</zValue>
+			<zValue>NAME_ISRAEL_GIDEON</zValue>
+			<zValue>NAME_ISRAEL_JEPHTHAH</zValue>
+			<zValue>NAME_ISRAEL_SAMSON</zValue>
+			<zValue>NAME_ISRAEL_ELI</zValue>
+			<zValue>NAME_ISRAEL_SAMUEL</zValue>
+			<zValue>NAME_ISRAEL_SAUL</zValue>
+			<zValue>NAME_ISRAEL_JONATHAN</zValue>
+			<zValue>NAME_ISRAEL_DAVID</zValue>
+			<zValue>NAME_ISRAEL_SOLOMON</zValue>
+			<zValue>NAME_ISRAEL_REHOBOAM</zValue>
+			<zValue>NAME_ISRAEL_JEROBOAM</zValue>
+			<zValue>NAME_ISRAEL_OMRI</zValue>
+			<zValue>NAME_ISRAEL_AHAB</zValue>
+			<zValue>NAME_ISRAEL_JEHU</zValue>
+			<zValue>NAME_ISRAEL_JEROBOAM_II</zValue>
+			<zValue>NAME_ISRAEL_ASA</zValue>
+			<zValue>NAME_ISRAEL_JEHOSHAPHAT</zValue>
+			<zValue>NAME_ISRAEL_UZZIAH</zValue>
+			<zValue>NAME_ISRAEL_HEZEKIAH</zValue>
+			<zValue>NAME_ISRAEL_JOSIAH</zValue>
+			<zValue>NAME_ISRAEL_MANASSEH</zValue>
+			<zValue>NAME_ISRAEL_MATTATHIAS</zValue>
+			<zValue>NAME_ISRAEL_ELEAZAR</zValue>
+			<zValue>NAME_ISRAEL_JONATHAN_APPHUS</zValue>
+			<zValue>NAME_ISRAEL_JUDAS</zValue>
+			<zValue>NAME_ISRAEL_SIMON</zValue>
+			<zValue>NAME_ISRAEL_HYRCANUS</zValue>
+			<zValue>NAME_ISRAEL_ARISTOBULUS</zValue>
+			<zValue>NAME_ISRAEL_ALEXANDER_JANNAEUS</zValue>
+			<zValue>NAME_ISRAEL_HEROD</zValue>
+			<zValue>NAME_ISRAEL_HEROD_ANTIPAS</zValue>
+			<zValue>NAME_ISRAEL_HEROD_ARCHELAUS</zValue>
+			<zValue>NAME_ISRAEL_AGRIPPA</zValue>
 		</aeFirstNamesMale>
 		<aeFirstNamesFemale>
-			<zValue>NAME_ISRAEL_SARAH</zValue><zValue>NAME_ISRAEL_REBEKAH</zValue><zValue>NAME_ISRAEL_LEAH</zValue><zValue>NAME_ISRAEL_RACHEL</zValue><zValue>NAME_ISRAEL_MIRIAM</zValue><zValue>NAME_ISRAEL_HANNAH</zValue><zValue>NAME_ISRAEL_DEBORAH</zValue><zValue>NAME_ISRAEL_HULDAH</zValue><zValue>NAME_ISRAEL_JEZEBEL</zValue><zValue>NAME_ISRAEL_ATHALIAH</zValue><zValue>NAME_ISRAEL_SALOME_ALEXANDRA</zValue><zValue>NAME_ISRAEL_MARIAMNE</zValue><zValue>NAME_ISRAEL_BERENICE</zValue><zValue>NAME_ISRAEL_DRUSILLA</zValue><zValue>NAME_ISRAEL_ABIGAIL</zValue><zValue>NAME_ISRAEL_BATHSHEBA</zValue><zValue>NAME_ISRAEL_ESTHER</zValue><zValue>NAME_ISRAEL_ZIPPORAH</zValue><zValue>NAME_ISRAEL_TAMAR</zValue><zValue>NAME_ISRAEL_DINAH</zValue><zValue>NAME_ISRAEL_MICHAL</zValue><zValue>NAME_ISRAEL_RIZPAH</zValue><zValue>NAME_ISRAEL_MAACAH</zValue><zValue>NAME_ISRAEL_TIRZAH</zValue><zValue>NAME_ISRAEL_JUDITH</zValue><zValue>NAME_ISRAEL_HERODIAS</zValue>
+			<zValue>NAME_ISRAEL_SARAH</zValue>
+			<zValue>NAME_ISRAEL_REBEKAH</zValue>
+			<zValue>NAME_ISRAEL_LEAH</zValue>
+			<zValue>NAME_ISRAEL_RACHEL</zValue>
+			<zValue>NAME_ISRAEL_MIRIAM</zValue>
+			<zValue>NAME_ISRAEL_HANNAH</zValue>
+			<zValue>NAME_ISRAEL_DEBORAH</zValue>
+			<zValue>NAME_ISRAEL_HULDAH</zValue>
+			<zValue>NAME_ISRAEL_JEZEBEL</zValue>
+			<zValue>NAME_ISRAEL_ATHALIAH</zValue>
+			<zValue>NAME_ISRAEL_SALOME_ALEXANDRA</zValue>
+			<zValue>NAME_ISRAEL_MARIAMNE</zValue>
+			<zValue>NAME_ISRAEL_BERENICE</zValue>
+			<zValue>NAME_ISRAEL_DRUSILLA</zValue>
+			<zValue>NAME_ISRAEL_ABIGAIL</zValue>
+			<zValue>NAME_ISRAEL_BATHSHEBA</zValue>
+			<zValue>NAME_ISRAEL_ESTHER</zValue>
+			<zValue>NAME_ISRAEL_ZIPPORAH</zValue>
+			<zValue>NAME_ISRAEL_TAMAR</zValue>
+			<zValue>NAME_ISRAEL_DINAH</zValue>
+			<zValue>NAME_ISRAEL_MICHAL</zValue>
+			<zValue>NAME_ISRAEL_RIZPAH</zValue>
+			<zValue>NAME_ISRAEL_MAACAH</zValue>
+			<zValue>NAME_ISRAEL_TIRZAH</zValue>
+			<zValue>NAME_ISRAEL_JUDITH</zValue>
+			<zValue>NAME_ISRAEL_HERODIAS</zValue>
 		</aeFirstNamesFemale>
 		<aeCityNames>
-			<zValue>CITYNAME_ISRAEL_JERUSALEM</zValue><zValue>CITYNAME_ISRAEL_HEBRON</zValue><zValue>CITYNAME_ISRAEL_BEERSHEBA</zValue><zValue>CITYNAME_ISRAEL_SHECHEM</zValue><zValue>CITYNAME_ISRAEL_SHILOH</zValue><zValue>CITYNAME_ISRAEL_LACHISH</zValue><zValue>CITYNAME_ISRAEL_MODIIN</zValue><zValue>CITYNAME_ISRAEL_CAESAREA</zValue><zValue>CITYNAME_ISRAEL_JERICHO</zValue><zValue>CITYNAME_ISRAEL_JOPPA</zValue><zValue>CITYNAME_ISRAEL_GAZA</zValue><zValue>CITYNAME_ISRAEL_TIBERIAS</zValue>
+			<zValue>CITYNAME_ISRAEL_JERUSALEM</zValue>
+			<zValue>CITYNAME_ISRAEL_HEBRON</zValue>
+			<zValue>CITYNAME_ISRAEL_BEERSHEBA</zValue>
+			<zValue>CITYNAME_ISRAEL_SHECHEM</zValue>
+			<zValue>CITYNAME_ISRAEL_SHILOH</zValue>
+			<zValue>CITYNAME_ISRAEL_LACHISH</zValue>
+			<zValue>CITYNAME_ISRAEL_MODIIN</zValue>
+			<zValue>CITYNAME_ISRAEL_CAESAREA</zValue>
+			<zValue>CITYNAME_ISRAEL_JERICHO</zValue>
+			<zValue>CITYNAME_ISRAEL_JOPPA</zValue>
+			<zValue>CITYNAME_ISRAEL_GAZA</zValue>
+			<zValue>CITYNAME_ISRAEL_TIBERIAS</zValue>
 		</aeCityNames>
 		<aeCharacterPortraits>
-			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_01</zValue><zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_02</zValue><zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_03</zValue><zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_04</zValue><zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_05</zValue><zValue>CHARACTER_PORTRAIT_HITTITE_LEADER_MALE_01</zValue><zValue>CHARACTER_PORTRAIT_HITTITE_LEADER_MALE_02</zValue><zValue>CHARACTER_PORTRAIT_PERSIA_LEADER_MALE_01</zValue><zValue>CHARACTER_PORTRAIT_PERSIA_LEADER_MALE_02</zValue><zValue>CHARACTER_PORTRAIT_PERSIA_LEADER_MALE_03</zValue><zValue>CHARACTER_PORTRAIT_PERSIA_LEADER_MALE_04</zValue><zValue>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_01</zValue><zValue>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_02</zValue><zValue>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_03</zValue><zValue>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_04</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_01</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_02</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_03</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_04</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_MALE_05</zValue>
+			<zValue>CHARACTER_PORTRAIT_HITTITE_LEADER_MALE_01</zValue>
+			<zValue>CHARACTER_PORTRAIT_HITTITE_LEADER_MALE_02</zValue>
+			<zValue>CHARACTER_PORTRAIT_PERSIA_LEADER_MALE_01</zValue>
+			<zValue>CHARACTER_PORTRAIT_PERSIA_LEADER_MALE_02</zValue>
+			<zValue>CHARACTER_PORTRAIT_PERSIA_LEADER_MALE_03</zValue>
+			<zValue>CHARACTER_PORTRAIT_PERSIA_LEADER_MALE_04</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_01</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_02</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_03</zValue>
+			<zValue>CHARACTER_PORTRAIT_GREECE_LEADER_FEMALE_04</zValue>
 		</aeCharacterPortraits>
 		<Story>TEXT_NATION_ISRAEL_KINGDOM_STORY</Story>
 	</Entry>

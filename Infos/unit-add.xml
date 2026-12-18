@@ -187,7 +187,7 @@
 			<zValue>UNITTRAIT_ISRAELITE_DEFENDER</zValue>
 		</aeUnitTrait>
 		<aeEffectUnit>
-            <zValue>EFFECTUNIT_MACCABEE_FLANKING</zValue>
+			<zValue>EFFECTUNIT_MACCABEE_FLANKING</zValue>
 			<zValue>EFFECTUNIT_FORMATION</zValue>
 			<zValue>EFFECTUNIT_STEALTH</zValue>
 		</aeEffectUnit>
